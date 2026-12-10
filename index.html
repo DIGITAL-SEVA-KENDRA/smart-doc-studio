@@ -5,19 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Smart Doc & Photo Studio | অনলাইন ডকুমেন্ট ও ফটো স্টুডিও</title>
 
-  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Google Fonts: Hind Siliguri & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <!-- PDF.js & jsPDF CDNs -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-
-  <!-- MediaPipe Selfie Segmentation -->
   <script src="https://cdn.jsdelivr.net/npm/@mediapipe/selfie_segmentation/selfie_segmentation.js" crossorigin="anonymous"></script>
 
   <script>
@@ -61,7 +56,6 @@
 </head>
 <body class="min-h-screen flex flex-col text-slate-800">
 
-  <!-- Toast Notification Banner -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm rounded-xl bg-slate-900 text-white px-4 py-3 shadow-xl border border-slate-700 text-sm transition-all">
     <div class="flex items-center gap-2.5">
       <span id="toast-icon" class="text-emerald-400 font-bold">✓</span>
@@ -69,7 +63,6 @@
     </div>
   </div>
 
-  <!-- Live Notice Banner -->
   <div id="live-notice-bar" class="hidden bg-blue-600 text-white px-4 py-2 text-center text-xs sm:text-sm font-semibold shadow-sm relative">
     <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 pr-6">
       <span>📢</span>
@@ -78,7 +71,6 @@
     <button onclick="document.getElementById('live-notice-bar').classList.add('hidden')" class="absolute right-3 top-1/2 -translate-y-1/2 text-white/80 hover:text-white text-xs font-bold px-1.5 py-0.5 rounded">✕</button>
   </div>
 
-  <!-- Top Header -->
   <header id="main-header" class="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white shadow-md transition-colors">
     <div class="max-w-7xl mx-auto px-4 py-4 sm:py-5 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
       <div class="flex items-center gap-3">
@@ -90,9 +82,9 @@
         <div>
           <h1 class="text-xl sm:text-2xl font-bold tracking-tight flex flex-wrap items-center gap-2">
             <span id="site-title-text">Smart Doc & Photo Studio</span>
-            <span id="site-badge-text" class="text-xs font-medium bg-blue-500/20 text-blue-200 border border-blue-400/30 px-2 py-0.5 rounded-full">প্রফেশনাল টুলস</span>
+            <span id="site-badge-text" class="text-xs font-medium bg-blue-500/20 text-blue-200 border border-blue-400/30 px-2 py-0.5 rounded-full">সহজ ও নিখুঁত টুলস</span>
           </h1>
-          <p id="site-subtitle-text" class="text-xs sm:text-sm text-slate-300">ফটো পরিষ্কার ও ট্রান্সফর্ম, ব্যাকগ্রাউন্ড রিমুভ ও কোয়ালিটি আপস্কেল, আইডি কার্ড ক্রপ এবং কাস্টম পিডিএফ সাইজ টুল</p>
+          <p id="site-subtitle-text" class="text-xs sm:text-sm text-slate-300">ফটো পরিষ্কার ও ট্রান্সফর্ম, নিখুঁত ব্যাকগ্রাউন্ড রিমুভ ও কোয়ালিটি বৃদ্ধি, আইডি কার্ড ক্রপ এবং পিডিএফ সাইজ টুল</p>
         </div>
       </div>
 
@@ -110,7 +102,6 @@
       </div>
     </div>
 
-    <!-- Navigation Tabs -->
     <div class="bg-slate-900/60 border-t border-white/10">
       <div class="max-w-7xl mx-auto px-3 sm:px-4">
         <nav class="flex overflow-x-auto no-scrollbar gap-2 py-2.5" aria-label="Tool Tabs">
@@ -131,7 +122,6 @@
     </div>
   </header>
 
-  <!-- Top Ad Slot -->
   <div id="ad-slot-top-wrapper" class="hidden max-w-7xl w-full mx-auto px-3 sm:px-4 pt-4">
     <div class="bg-white border border-slate-200 rounded-xl p-2.5 text-center shadow-sm">
       <span class="block text-[10px] uppercase tracking-wider text-slate-400 mb-1">বিজ্ঞাপন</span>
@@ -139,7 +129,6 @@
     </div>
   </div>
 
-  <!-- Main Workspace Container -->
   <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-4 py-5 sm:py-6">
 
     <!-- ===================================================================== -->
@@ -149,7 +138,7 @@
       <div class="lg:col-span-4 bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-5 space-y-4 h-fit">
         <div>
           <h2 class="text-lg font-bold text-slate-900">ফটো পরিষ্কার, সোজা ও ট্রান্সফর্ম</h2>
-          <p class="text-xs text-slate-500 mt-0.5">চারটি কোণা নির্ধারণ করে বাঁকা পাতা বা ডকুমেন্ট সোজা করুন এবং আসল মাপে সেভ করুন</p>
+          <p class="text-xs text-slate-500 mt-0.5">এক ক্লিকে পরিষ্কার করুন বা চার কোণা টেনে বাঁকা ডকুমেন্ট সোজা করুন</p>
         </div>
 
         <label class="flex flex-col items-center justify-center w-full p-4 border-2 border-dashed border-blue-300 rounded-xl bg-blue-50/50 hover:bg-blue-50 cursor-pointer transition">
@@ -201,7 +190,7 @@
               </button>
             </div>
             <p class="text-[11px] text-amber-900 leading-relaxed">
-              চারটি হ্যান্ডেল (TL, TR, BR, BL) টেনে ডকুমেন্ট বা ছবির চার কোণায় বসান, তারপর <strong>ট্রান্সফর্ম ও সোজা</strong> চাপুন।
+              চারটি হ্যান্ডেল (TL, TR, BR, BL) টেনে কোণায় বসান, তারপর <strong>ট্রান্সফর্ম ও সোজা</strong> চাপুন।
             </p>
           </div>
         </div>
@@ -273,56 +262,54 @@
     </section>
 
     <!-- ===================================================================== -->
-    <!-- TOOL 2: PRECISION BACKGROUND REMOVER + QUALITY UPSCALER & ENHANCER    -->
+    <!-- TOOL 2: CLEAN & SIMPLE BACKGROUND REMOVER + QUALITY UPSCALER         -->
     <!-- ===================================================================== -->
     <section id="panel-bgremove" class="tool-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-5">
       <div class="lg:col-span-4 bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-5 space-y-4 h-fit">
         <div>
           <h2 class="text-lg font-bold text-slate-900">ব্যাকগ্রাউন্ড রিমুভ ও কোয়ালিটি</h2>
-          <p class="text-xs text-slate-500 mt-0.5">সাবজেক্টের খুব কাছ থেকে নিখুঁত ব্যাকগ্রাউন্ড রিমুভ ও ছবির কোয়ালিটি বৃদ্ধি</p>
+          <p class="text-xs text-slate-500 mt-0.5">এক ক্লিকে সাবজেক্টের কাছ থেকে পরিষ্কার ব্যাকগ্রাউন্ড কাটা ও কোয়ালিটি বৃদ্ধি</p>
         </div>
 
         <label class="flex flex-col items-center justify-center w-full p-3.5 border-2 border-dashed border-indigo-300 rounded-xl bg-indigo-50/50 hover:bg-indigo-50 cursor-pointer transition">
           <span class="text-sm font-semibold text-indigo-700">📸 ছবি নির্বাচন করুন</span>
-          <span class="text-xs text-slate-500 mt-1">JPG / PNG (আসল সাইজ বজায় থাকবে)</span>
+          <span class="text-xs text-slate-500 mt-1">JPG / PNG</span>
           <input type="file" id="bg-upload" accept="image/*" class="hidden" />
         </label>
 
-        <!-- Precision Background Removal -->
         <div class="space-y-2.5 bg-indigo-50/40 border border-indigo-100 rounded-xl p-3">
           <button onclick="runAutoBackgroundRemove()" id="btn-ai-bg" class="w-full py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold shadow flex items-center justify-center gap-2 transition">
-            <span>🪄 স্মার্ট ব্যাকগ্রাউন্ড রিমুভ</span>
+            <span>🪄 এক ক্লিকে ব্যাকগ্রাউন্ড রিমুভ</span>
           </button>
 
           <div>
             <div class="flex justify-between text-xs font-semibold mb-1">
-              <span>কাটিং টাইটনেস (বাইরের অংশ কাটা)</span>
-              <span id="val-bg-tightness" class="text-indigo-700">70%</span>
+              <span>কাটিং টাইটনেস (সাবজেক্টের কাছের অংশ)</span>
+              <span id="val-bg-tightness" class="text-indigo-700">75%</span>
             </div>
-            <input type="range" id="bg-tightness" min="15" max="95" value="70" oninput="document.getElementById('val-bg-tightness').textContent = this.value + '%'; if(bgOrigImage) rebuildProcessedMask();" class="w-full" />
+            <input type="range" id="bg-tightness" min="20" max="95" value="75" oninput="document.getElementById('val-bg-tightness').textContent = this.value + '%'; if(bgOrigImage) rebuildProcessedMask();" class="w-full" />
           </div>
 
           <div>
             <div class="flex justify-between text-xs font-semibold mb-1">
-              <span>প্রান্ত স্মুথ ও সফটনেস (Feather)</span>
-              <span id="val-bg-feather" class="text-indigo-700">25%</span>
+              <span>প্রান্ত স্মুথনেস (Edge Smooth)</span>
+              <span id="val-bg-feather" class="text-indigo-700">20%</span>
             </div>
-            <input type="range" id="bg-feather" min="0" max="80" value="25" oninput="document.getElementById('val-bg-feather').textContent = this.value + '%'; if(bgOrigImage) rebuildProcessedMask();" class="w-full" />
+            <input type="range" id="bg-feather" min="0" max="70" value="20" oninput="document.getElementById('val-bg-feather').textContent = this.value + '%'; if(bgOrigImage) rebuildProcessedMask();" class="w-full" />
           </div>
 
-          <p id="ai-bg-status" class="text-[11px] text-slate-600 text-center">সাবজেক্টের পাশে বাড়তি ব্যাকগ্রাউন্ড থাকলে কাটিং টাইটনেস বাড়ান বা নিচের ব্রাশ ব্যবহার করুন।</p>
+          <p id="ai-bg-status" class="text-[11px] text-slate-600 text-center">ছবি আপলোড করে বাটন চাপুন — বাইরের বাড়তি ব্যাকগ্রাউন্ড সহজেই পরিষ্কার হবে।</p>
         </div>
 
-        <!-- Photo Quality Boost & Upscale -->
         <div class="space-y-2.5 bg-emerald-50/50 border border-emerald-200 rounded-xl p-3">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-emerald-950">💎 ছবির কোয়ালিটি ও রেজোলিউশন বৃদ্ধি</span>
-            <span id="val-bg-quality" class="text-xs font-bold text-emerald-700">40%</span>
+            <span class="text-xs font-bold text-emerald-950">💎 ছবির কোয়ালিটি বৃদ্ধি</span>
+            <span id="val-bg-quality" class="text-xs font-bold text-emerald-700">50%</span>
           </div>
-          <input type="range" id="bg-quality-boost" min="0" max="100" value="40" oninput="document.getElementById('val-bg-quality').textContent = this.value + '%'; if(bgOrigImage) renderBgComposite();" class="w-full" />
+          <input type="range" id="bg-quality-boost" min="0" max="100" value="50" oninput="document.getElementById('val-bg-quality').textContent = this.value + '%'; if(bgOrigImage) renderBgComposite();" class="w-full" />
 
           <div class="flex items-center justify-between pt-1">
-            <span class="text-xs font-semibold text-emerald-950">আউটপুট রেজোলিউশন:</span>
+            <span class="text-xs font-semibold text-emerald-950">রেজোলিউশন:</span>
             <div class="inline-flex rounded-lg overflow-hidden border border-emerald-300 bg-white text-xs font-bold">
               <button type="button" onclick="setBgUpscale(1)" id="upscale-1x" class="px-2.5 py-1 bg-emerald-600 text-white">1x আসল</button>
               <button type="button" onclick="setBgUpscale(2)" id="upscale-2x" class="px-2.5 py-1 text-emerald-800 hover:bg-emerald-50">2x HD আপস্কেল</button>
@@ -330,7 +317,6 @@
           </div>
         </div>
 
-        <!-- Background Color Picker -->
         <div class="pt-1 border-t border-slate-100">
           <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">নতুন ব্যাকগ্রাউন্ড কালার</label>
           <div class="flex flex-wrap items-center gap-2">
@@ -344,9 +330,8 @@
           </div>
         </div>
 
-        <!-- Manual Touch-Up Brush -->
         <div class="pt-2 border-t border-slate-100 space-y-2">
-          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">ম্যানুয়াল ব্রাশ (প্রান্ত নিখুঁত করতে)</label>
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">সাহায্যকারী ব্রাশ (দরকার হলে)</label>
           <div class="grid grid-cols-3 gap-1.5">
             <button onclick="setBrushMode('none')" id="brush-none" class="py-1.5 px-2 rounded-lg text-xs font-bold bg-indigo-600 text-white">✋ বন্ধ</button>
             <button onclick="setBrushMode('erase')" id="brush-erase" class="py-1.5 px-2 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">🧹 মুছুন</button>
@@ -355,13 +340,12 @@
           <div>
             <div class="flex justify-between text-xs font-semibold mb-1">
               <span>ব্রাশের সাইজ</span>
-              <span id="val-brush-size" class="text-indigo-600">16px</span>
+              <span id="val-brush-size" class="text-indigo-600">18px</span>
             </div>
-            <input type="range" id="bg-brush-size" min="3" max="80" value="16" class="w-full" />
+            <input type="range" id="bg-brush-size" min="4" max="80" value="18" class="w-full" />
           </div>
         </div>
 
-        <!-- Export -->
         <div class="pt-2 border-t border-slate-100 space-y-2">
           <div class="flex items-center justify-between">
             <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">ডাউনলোড সাইজ</label>
@@ -377,14 +361,14 @@
       <div class="lg:col-span-8 bg-white rounded-2xl shadow-sm border border-slate-200 p-4 flex flex-col">
         <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-100">
           <span class="text-sm font-bold text-slate-700">ব্যাকগ্রাউন্ড ও কোয়ালিটি প্রিভিউ</span>
-          <button onclick="resetBgMask()" class="text-xs font-semibold text-rose-600 hover:underline">মাস্ক রিসেট</button>
+          <button onclick="resetBgMask()" class="text-xs font-semibold text-rose-600 hover:underline">রিসেট</button>
         </div>
 
         <div class="flex-1 min-h-[340px] sm:min-h-[460px] checkerboard rounded-xl flex items-center justify-center overflow-auto p-3">
           <div id="bg-placeholder" class="text-center text-slate-500 bg-white/90 p-6 rounded-2xl shadow-sm">
             <p class="text-4xl mb-2">🖼️</p>
             <p class="text-sm font-semibold">যেকোনো ছবি আপলোড করুন</p>
-            <p class="text-xs mt-1">সাবজেক্টের কাছ থেকে ব্যাকগ্রাউন্ড রিমুভ করে কোয়ালিটি বাড়িয়ে সেভ করুন</p>
+            <p class="text-xs mt-1">এক ক্লিকে সাবজেক্টের কাছ থেকে ব্যাকগ্রাউন্ড রিমুভ ও কোয়ালিটি বৃদ্ধি</p>
           </div>
           <canvas id="bg-canvas" class="hidden max-w-full max-h-[540px] rounded shadow-md cursor-crosshair touch-none"></canvas>
         </div>
@@ -392,13 +376,13 @@
     </section>
 
     <!-- ===================================================================== -->
-    <!-- TOOL 3: AADHAR / ID MAKER ZOOM AT CURSOR + MOVE & RESIZE CROP BOX    -->
+    <!-- TOOL 3: EASY & ACCURATE ID CROP WITH MOVE + 8-HANDLE RESIZE          -->
     <!-- ===================================================================== -->
     <section id="panel-idcard" class="tool-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-5">
       <div class="lg:col-span-4 bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-5 space-y-4 h-fit">
         <div>
           <h2 class="text-lg font-bold text-slate-900">আধার ও আইডি কার্ড ক্রপ</h2>
-          <p class="text-xs text-slate-500 mt-0.5">জুম করে বক্স টানুন, পরে বক্স নাড়িয়ে (উপরে-নিচে) বা হ্যান্ডেল ধরে ছোট-বড় করে সেভ করুন</p>
+          <p class="text-xs text-slate-500 mt-0.5">জুম করে বক্স টানুন, পরে বক্স নাড়িয়ে (উপরে-নিচে) বা হ্যান্ডেল টেনে ছোট-বড় করে সেভ করুন</p>
         </div>
 
         <div class="space-y-2">
@@ -433,7 +417,7 @@
             <button onclick="zoomIdAtPoint(0.25)" class="py-1.5 px-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold">🔍+ জুম ইন</button>
             <button onclick="resetIdZoom()" class="py-1.5 px-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold">↺ ফিট</button>
           </div>
-          <p class="text-[11px] text-slate-500">বক্সের ভেতর ধরে উপরে-নিচে/বামে-ডানে সরান এবং নীল হ্যান্ডেল টেনে সাইজ ছোট-বড় করুন।</p>
+          <p class="text-[11px] text-slate-500">বক্সের ভেতর ধরে উপরে-নিচে/বামে-ডানে সরান এবং ৮টি হ্যান্ডেল টেনে সাইজ ছোট-বড় করুন।</p>
         </div>
 
         <div class="pt-2 border-t border-slate-100 space-y-2">
@@ -497,7 +481,7 @@
     </section>
 
     <!-- ===================================================================== -->
-    <!-- TOOL 4: PDF TARGET SIZE CONVERTER (CUSTOM KB COMPRESSOR)              -->
+    <!-- TOOL 4: PDF TARGET SIZE CONVERTER                                      -->
     <!-- ===================================================================== -->
     <section id="panel-pdfsize" class="tool-panel hidden max-w-3xl mx-auto">
       <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-7 space-y-5">
@@ -564,7 +548,6 @@
       </div>
     </section>
 
-    <!-- Bottom Ad Slot -->
     <div id="ad-slot-bottom-wrapper" class="hidden mt-6">
       <div class="bg-white border border-slate-200 rounded-xl p-2.5 text-center shadow-sm">
         <span class="block text-[10px] uppercase tracking-wider text-slate-400 mb-1">বিজ্ঞাপন</span>
@@ -574,9 +557,8 @@
 
   </main>
 
-  <!-- Footer -->
   <footer class="bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-500">
-    <p id="site-footer-text">Smart Doc & Photo Studio — সম্পূর্ণ ব্রাউজার-ভিত্তিক প্রফেশনাল ইউটিলিটি | GitHub Pages Ready</p>
+    <p id="site-footer-text">Smart Doc & Photo Studio — সম্পূর্ণ ব্রাউজার-ভিত্তিক সহজ ও নিখুঁত ইউটিলিটি | GitHub Pages Ready</p>
   </footer>
 
   <!-- ======================================================================= -->
@@ -746,11 +728,11 @@
       "noticeText": "স্বাগতম! আপনার ছবি ও ডকুমেন্ট এখন সহজেই অনলাইনে প্রসেস করুন।",
       "noticeColor": "bg-blue-600",
       "siteTitle": "Smart Doc & Photo Studio",
-      "siteBadge": "প্রফেশনাল টুলস",
-      "siteSubtitle": "ফটো পরিষ্কার ও ট্রান্সফর্ম, ব্যাকগ্রাউন্ড রিমুভ ও কোয়ালিটি আপস্কেল, আইডি কার্ড ক্রপ এবং কাস্টম পিডিএফ সাইজ টুল",
+      "siteBadge": "সহজ ও নিখুঁত টুলস",
+      "siteSubtitle": "ফটো পরিষ্কার ও ট্রান্সফর্ম, নিখুঁত ব্যাকগ্রাউন্ড রিমুভ ও কোয়ালিটি বৃদ্ধি, আইডি কার্ড ক্রপ এবং পিডিএফ সাইজ টুল",
       "themePreset": "blue",
       "bgTone": "#f1f5f9",
-      "footerText": "Smart Doc & Photo Studio — সম্পূর্ণ ব্রাউজার-ভিত্তিক প্রফেশনাল ইউটিলিটি | GitHub Pages Ready",
+      "footerText": "Smart Doc & Photo Studio — সম্পূর্ণ ব্রাউজার-ভিত্তিক সহজ ও নিখুঁত ইউটিলিটি | GitHub Pages Ready",
       "tools": {
         "enhance": true,
         "bgremove": true,
@@ -777,10 +759,7 @@
       window._toastTimer = setTimeout(() => toast.classList.add('hidden'), 3200);
     }
 
-    // =========================================================================
-    // ADMIN ENGINE & AD SLOT INJECTION
-    // =========================================================================
-    const STORAGE_KEY = 'smart_doc_studio_admin_cfg_v3';
+    const STORAGE_KEY = 'smart_doc_studio_admin_cfg_v4';
     let currentSiteConfig = null;
     let isAdminAuthenticated = false;
 
@@ -797,11 +776,11 @@
           noticeText: '',
           noticeColor: 'bg-blue-600',
           siteTitle: 'Smart Doc & Photo Studio',
-          siteBadge: 'প্রফেশনাল টুলস',
-          siteSubtitle: 'ফটো পরিষ্কার ও ট্রান্সফর্ম, ব্যাকগ্রাউন্ড রিমুভ ও কোয়ালিটি আপস্কেল, আইডি কার্ড ক্রপ এবং কাস্টম পিডিএফ সাইজ টুল',
+          siteBadge: 'সহজ ও নিখুঁত টুলস',
+          siteSubtitle: 'ফটো পরিষ্কার ও ট্রান্সফর্ম, নিখুঁত ব্যাকগ্রাউন্ড রিমুভ ও কোয়ালিটি বৃদ্ধি, আইডি কার্ড ক্রপ এবং পিডিএফ সাইজ টুল',
           themePreset: 'blue',
           bgTone: '#f1f5f9',
-          footerText: 'Smart Doc & Photo Studio — সম্পূর্ণ ব্রাউজার-ভিত্তিক প্রফেশনাল ইউটিলিটি | GitHub Pages Ready',
+          footerText: 'Smart Doc & Photo Studio — সম্পূর্ণ ব্রাউজার-ভিত্তিক সহজ ও নিখুঁত ইউটিলিটি | GitHub Pages Ready',
           tools: { enhance: true, bgremove: true, idcard: true, pdfsize: true }
         };
       }
@@ -985,7 +964,7 @@
         noticeText: document.getElementById('adm-notice-text').value.trim(),
         noticeColor: document.getElementById('adm-notice-color').value,
         siteTitle: document.getElementById('adm-site-title').value.trim() || 'Smart Doc & Photo Studio',
-        siteBadge: document.getElementById('adm-site-badge').value.trim() || 'প্রফেশনাল টুলস',
+        siteBadge: document.getElementById('adm-site-badge').value.trim() || 'সহজ ও নিখুঁত টুলস',
         siteSubtitle: document.getElementById('adm-site-subtitle').value.trim(),
         themePreset: document.getElementById('adm-theme-preset').value,
         bgTone: document.getElementById('adm-bg-tone').value,
@@ -1059,8 +1038,8 @@
       const clientX = clientEvent.touches ? clientEvent.touches[0].clientX : clientEvent.clientX;
       const clientY = clientEvent.touches ? clientEvent.touches[0].clientY : clientEvent.clientY;
       return {
-        x: ((clientX - rect.left) / rect.width) * canvas.width,
-        y: ((clientY - rect.top) / rect.height) * canvas.height
+        x: ((clientX - rect.left) / Math.max(1, rect.width)) * canvas.width,
+        y: ((clientY - rect.top) / Math.max(1, rect.height)) * canvas.height
       };
     }
 
@@ -1143,8 +1122,8 @@
     }
 
     function initDefaultCorners(w, h) {
-      const padX = Math.round(w * 0.12);
-      const padY = Math.round(h * 0.12);
+      const padX = Math.round(w * 0.1);
+      const padY = Math.round(h * 0.1);
       return [
         { x: padX, y: padY },
         { x: w - padX, y: padY },
@@ -1183,9 +1162,11 @@
 
     enhCanvas.addEventListener('pointerdown', (e) => {
       if (!enhImage || !enhTransformMode || !enhCorners) return;
+      e.preventDefault();
+      enhCanvas.setPointerCapture(e.pointerId);
       const pos = getCanvasCoords(enhCanvas, e);
       const scaleRatio = enhCanvas.width / Math.max(1, enhCanvas.getBoundingClientRect().width);
-      const hitRadius = 24 * scaleRatio;
+      const hitRadius = 26 * scaleRatio;
 
       let closestIdx = -1;
       let minDist = hitRadius;
@@ -1205,6 +1186,7 @@
 
     enhCanvas.addEventListener('pointermove', (e) => {
       if (!enhImage || !enhTransformMode || !enhCorners || activeCornerIdx === -1) return;
+      e.preventDefault();
       const pos = getCanvasCoords(enhCanvas, e);
       enhCorners[activeCornerIdx] = {
         x: Math.max(0, Math.min(enhCanvas.width, pos.x)),
@@ -1472,7 +1454,7 @@
     }
 
     // =========================================================================
-    // TOOL 2: PRECISION BACKGROUND REMOVER + QUALITY UPSCALER & ENHANCER
+    // TOOL 2: CLEAN & EASY BACKGROUND REMOVER + QUALITY BOOST
     // =========================================================================
     let bgOrigImage = null;
     let bgRawProbCanvas = document.createElement('canvas');
@@ -1541,6 +1523,7 @@
           document.getElementById('bg-placeholder').classList.add('hidden');
           bgCanvas.classList.remove('hidden');
           showToast(`ছবি লোড হয়েছে (${w}×${h} px)।`);
+          runAutoBackgroundRemove();
         };
         img.src = ev.target.result;
       };
@@ -1580,11 +1563,14 @@
 
     bgCanvas.addEventListener('pointerdown', (e) => {
       if (!bgOrigImage || bgBrushMode === 'none') return;
+      e.preventDefault();
+      bgCanvas.setPointerCapture(e.pointerId);
       isBgDrawing = true;
       paintMask(e);
     });
     bgCanvas.addEventListener('pointermove', (e) => {
       if (!isBgDrawing || bgBrushMode === 'none') return;
+      e.preventDefault();
       paintMask(e);
     });
     window.addEventListener('pointerup', () => {
@@ -1635,9 +1621,9 @@
       const tightness = parseInt(document.getElementById('bg-tightness').value, 10);
       const featherPct = parseInt(document.getElementById('bg-feather').value, 10);
 
-      // Tightness pushes threshold higher so distant/loose background around subject is trimmed cleanly
-      const threshold = Math.round(70 + (tightness / 100) * 155);
-      const bandWidth = Math.max(6, Math.round(8 + (featherPct / 100) * 34));
+      // Higher threshold trims away background right up to the subject
+      const threshold = Math.round(85 + (tightness / 100) * 145);
+      const bandWidth = Math.max(5, Math.round(6 + (featherPct / 100) * 28));
 
       const raw = bgRawProbCtx.getImageData(0, 0, w, h).data;
       const eraseData = bgManualEraseCtx.getImageData(0, 0, w, h).data;
@@ -1652,12 +1638,8 @@
 
       for (let i = 0; i < raw.length; i += 4) {
         let p = raw[i];
-        if (restoreData[i + 3] > 20) {
-          p = 255;
-        }
-        if (eraseData[i + 3] > 20) {
-          p = 0;
-        }
+        if (restoreData[i + 3] > 20) p = 255;
+        if (eraseData[i + 3] > 20) p = 0;
 
         let alpha = 0;
         if (p >= threshold + bandWidth * 0.5) {
@@ -1678,7 +1660,7 @@
       tCtx.putImageData(imgOut, 0, 0);
 
       bgMaskCtx.clearRect(0, 0, w, h);
-      const blurPx = (featherPct / 100) * 2.2;
+      const blurPx = (featherPct / 100) * 1.8;
       if (blurPx > 0.1) {
         bgMaskCtx.save();
         bgMaskCtx.filter = `blur(${blurPx.toFixed(1)}px)`;
@@ -1696,7 +1678,7 @@
       const btn = document.getElementById('btn-ai-bg');
       const status = document.getElementById('ai-bg-status');
       btn.disabled = true;
-      status.textContent = '⏳ সাবজেক্টের সীমানা নির্ধারণ করে ব্যাকগ্রাউন্ড সরানো হচ্ছে...';
+      status.textContent = '⏳ সাবজেক্টের কাছ থেকে ব্যাকগ্রাউন্ড কাটা হচ্ছে...';
 
       const w = bgOrigImage.width;
       const h = bgOrigImage.height;
@@ -1709,7 +1691,7 @@
           selfieSegmentation.setOptions({ modelSelection: 1, selfieMode: false });
 
           await new Promise((resolve, reject) => {
-            const timeout = setTimeout(() => reject(new Error('Timeout')), 12000);
+            const timeout = setTimeout(() => reject(new Error('Timeout')), 10000);
             selfieSegmentation.onResults((results) => {
               clearTimeout(timeout);
               bgRawProbCtx.clearRect(0, 0, w, h);
@@ -1720,23 +1702,20 @@
           });
 
           rebuildProcessedMask();
-          status.textContent = '✅ সাবজেক্টের কাছ থেকে ব্যাকগ্রাউন্ড রিমুভ হয়েছে।';
-          showToast('ব্যাকগ্রাউন্ড রিমুভ সম্পন্ন হয়েছে।');
+          status.textContent = '✅ নিখুঁতভাবে ব্যাকগ্রাউন্ড রিমুভ হয়েছে।';
         } else {
           throw new Error('Fallback');
         }
       } catch (err) {
         smartForegroundSegmentation(w, h);
         rebuildProcessedMask();
-        status.textContent = '✅ সাবজেক্ট শনাক্ত করে ব্যাকগ্রাউন্ড সরানো হয়েছে।';
-        showToast('ব্যাকগ্রাউন্ড রিমুভ সম্পন্ন হয়েছে।');
+        status.textContent = '✅ সাবজেক্টের কাছ থেকে ব্যাকগ্রাউন্ড রিমুভ হয়েছে।';
       } finally {
         btn.disabled = false;
       }
     }
 
     function smartForegroundSegmentation(w, h) {
-      // Sample border & outer margin pixels so outer background is cleanly removed
       const tmp = document.createElement('canvas');
       tmp.width = w;
       tmp.height = h;
@@ -1744,25 +1723,28 @@
       tCtx.drawImage(bgOrigImage, 0, 0, w, h);
       const imgData = tCtx.getImageData(0, 0, w, h).data;
 
-      const bgSamples = [];
-      const margin = Math.max(2, Math.floor(Math.min(w, h) * 0.04));
-      const step = Math.max(1, Math.floor(Math.max(w, h) / 70));
+      // Sample edge and outer perimeter colors
+      const bgColors = [];
+      const stepX = Math.max(1, Math.floor(w / 60));
+      const stepY = Math.max(1, Math.floor(h / 60));
+      const band = Math.max(2, Math.floor(Math.min(w, h) * 0.05));
 
-      for (let x = 0; x < w; x += step) {
-        for (let m = 0; m < margin; m += Math.max(1, Math.floor(margin / 2))) {
-          bgSamples.push([x, m], [x, h - 1 - m]);
+      for (let x = 0; x < w; x += stepX) {
+        for (let b = 0; b < band; b += Math.max(1, Math.floor(band / 2))) {
+          const idxTop = (b * w + x) * 4;
+          const idxBot = ((h - 1 - b) * w + x) * 4;
+          bgColors.push([imgData[idxTop], imgData[idxTop + 1], imgData[idxTop + 2]]);
+          bgColors.push([imgData[idxBot], imgData[idxBot + 1], imgData[idxBot + 2]]);
         }
       }
-      for (let y = 0; y < h; y += step) {
-        for (let m = 0; m < margin; m += Math.max(1, Math.floor(margin / 2))) {
-          bgSamples.push([m, y], [w - 1 - m, y]);
+      for (let y = 0; y < h; y += stepY) {
+        for (let b = 0; b < band; b += Math.max(1, Math.floor(band / 2))) {
+          const idxLeft = (y * w + b) * 4;
+          const idxRight = (y * w + (w - 1 - b)) * 4;
+          bgColors.push([imgData[idxLeft], imgData[idxLeft + 1], imgData[idxLeft + 2]]);
+          bgColors.push([imgData[idxRight], imgData[idxRight + 1], imgData[idxRight + 2]]);
         }
       }
-
-      const bgColors = bgSamples.map(([sx, sy]) => {
-        const idx = (sy * w + sx) * 4;
-        return [imgData[idx], imgData[idx + 1], imgData[idx + 2]];
-      });
 
       const probData = bgRawProbCtx.createImageData(w, h);
       const pd = probData.data;
@@ -1773,19 +1755,19 @@
           const r = imgData[idx], g = imgData[idx + 1], b = imgData[idx + 2];
 
           let minDist = Infinity;
-          for (let s = 0; s < bgColors.length; s += 2) {
+          for (let s = 0; s < bgColors.length; s++) {
             const c = bgColors[s];
             const dist = Math.hypot(r - c[0], g - c[1], b - c[2]);
             if (dist < minDist) minDist = dist;
           }
 
-          // Focus weight toward central subject while penalizing far outer borders
-          const nx = (x - w * 0.5) / (w * 0.5);
-          const ny = (y - h * 0.46) / (h * 0.54);
-          const radialDist = Math.hypot(nx * 0.95, ny * 0.9);
-          const centerWeight = radialDist < 0.72 ? (1 - radialDist / 0.72) * 75 : -45;
+          // Tighter center bias so background near subject is dropped cleanly
+          const nx = (x - w * 0.5) / (w * 0.44);
+          const ny = (y - h * 0.47) / (h * 0.48);
+          const radialDist = Math.hypot(nx, ny);
+          const centerBias = radialDist < 0.65 ? (1 - radialDist / 0.65) * 65 : -55;
 
-          const score = Math.min(255, Math.max(0, minDist * 3.6 + centerWeight));
+          const score = Math.min(255, Math.max(0, minDist * 3.8 + centerBias));
           pd[idx] = score;
           pd[idx + 1] = score;
           pd[idx + 2] = score;
@@ -1800,7 +1782,6 @@
       const outH = bgOrigImage.height * bgUpscaleFactor;
       const qLevel = parseInt(document.getElementById('bg-quality-boost').value, 10) / 100;
 
-      // Upscale original subject & mask cleanly
       const upOrig = document.createElement('canvas');
       upOrig.width = outW;
       upOrig.height = outH;
@@ -1808,8 +1789,8 @@
       uCtx.imageSmoothingEnabled = true;
       uCtx.imageSmoothingQuality = 'high';
       if (qLevel > 0) {
-        const bright = 100 + qLevel * 8;
-        const contrast = 100 + qLevel * 18;
+        const bright = 100 + qLevel * 9;
+        const contrast = 100 + qLevel * 20;
         const sat = 100 + qLevel * 12;
         uCtx.filter = `brightness(${bright.toFixed(1)}%) contrast(${contrast.toFixed(1)}%) saturate(${sat.toFixed(1)}%)`;
       }
@@ -1817,7 +1798,7 @@
       uCtx.filter = 'none';
 
       if (qLevel > 0.05) {
-        applySharpenFilter(uCtx, outW, outH, qLevel * 0.85);
+        applySharpenFilter(uCtx, outW, outH, qLevel * 0.9);
       }
 
       const upMask = document.createElement('canvas');
@@ -1881,11 +1862,11 @@
         link.href = composed.toDataURL('image/png');
       }
       link.click();
-      showToast(`কোয়ালিটি আপডেটসহ (${w}×${h} px) ডাউনলোড হয়েছে।`);
+      showToast(`নিখুঁত ছবি (${w}×${h} px) ডাউনলোড হয়েছে।`);
     }
 
     // =========================================================================
-    // TOOL 3: AADHAR / ID MAKER ZOOM AT POINTER + MOVE & 8-HANDLE RESIZE BOX
+    // TOOL 3: EASY ID CROP WITH MOVE & 8-HANDLE RESIZE
     // =========================================================================
     let idSourceImg = null;
     let idBaseWidth = 0;
@@ -1895,16 +1876,15 @@
     let idPdfDoc = null;
     let idPdfBuffer = null;
 
-    // cropRect is stored in unscaled source image coordinates: { x, y, w, h }
     let cropRect = null;
-    // Interaction modes: 'create' | 'move' | 'resize' | null
-    let idInteractMode = null;
-    let activeResizeHandle = null; // 'nw' | 'n' | 'ne' | 'e' | 'se' | 's' | 'sw' | 'w'
+    let cropStart = { x: 0, y: 0 };
+    let idInteractMode = null; // 'create' | 'move' | 'resize' | null
+    let activeResizeHandle = null;
     let idDragStart = { x: 0, y: 0 };
     let initialCropRect = null;
     let lastPointerClientPos = null;
 
-    const CARD_ASPECT = 85.6 / 54.0; // ~1.585
+    const CARD_ASPECT = 85.6 / 54.0;
 
     const idUpload = document.getElementById('id-upload');
     const idSourceCanvas = document.getElementById('id-source-canvas');
@@ -1931,7 +1911,7 @@
             c.height = img.height;
             c.getContext('2d').drawImage(img, 0, 0);
             setIdSourceCanvas(c);
-            showToast('কার্ডের ছবি লোড হয়েছে। জুম করে বক্স টানুন ও অ্যাডজাস্ট করুন।');
+            showToast('কার্ডের ছবি লোড হয়েছে। বক্স টেনে বা হ্যান্ডেল ধরে সহজেই অ্যাডজাস্ট করুন।');
           };
           img.src = ev.target.result;
         };
@@ -1962,7 +1942,7 @@
           document.getElementById('id-pdf-pages').classList.remove('hidden');
         }
         await renderSelectedIdPdfPage();
-        showToast('পিডিএফ লোড হয়েছে। জুম করে বক্স টানুন ও অ্যাডজাস্ট করুন।');
+        showToast('পিডিএফ লোড হয়েছে। বক্স টেনে বা হ্যান্ডেল ধরে সহজেই অ্যাডজাস্ট করুন।');
       } catch (err) {
         if (err.name === 'PasswordException') {
           document.getElementById('pdf-pass-box').classList.remove('hidden');
@@ -1993,7 +1973,16 @@
       const maxFitW = Math.max(300, idScrollContainer.clientWidth - 32);
       idFitScale = Number(Math.min(1, maxFitW / idBaseWidth).toFixed(2)) || 1;
       idZoomScale = idFitScale;
-      cropRect = null;
+
+      // Provide a ready-to-move/resize crop box right away so user can move/resize immediately or draw a new one
+      const boxW = Math.min(idBaseWidth * 0.65, idBaseWidth * 0.55);
+      const boxH = boxW / CARD_ASPECT;
+      cropRect = {
+        x: Math.round((idBaseWidth - boxW) / 2),
+        y: Math.round((idBaseHeight - boxH) / 2),
+        w: Math.round(boxW),
+        h: Math.round(boxH)
+      };
 
       applyIdZoomAndRedraw();
       document.getElementById('id-placeholder').classList.add('hidden');
@@ -2026,10 +2015,7 @@
       const containerRect = idScrollContainer.getBoundingClientRect();
       const canvasRect = idSourceCanvas.getBoundingClientRect();
 
-      let focusXInCanvas;
-      let focusYInCanvas;
-      let focusXInViewport;
-      let focusYInViewport;
+      let focusXInCanvas, focusYInCanvas, focusXInViewport, focusYInViewport;
 
       if (anchorClientX !== null && anchorClientY !== null) {
         focusXInViewport = anchorClientX - containerRect.left;
@@ -2054,11 +2040,8 @@
       idZoomScale = nextScale;
       applyIdZoomAndRedraw();
 
-      const newFocusXInCanvas = focusXInCanvas * ratio;
-      const newFocusYInCanvas = focusYInCanvas * ratio;
-
-      idScrollContainer.scrollLeft = Math.max(0, idSourceCanvas.offsetLeft + newFocusXInCanvas - focusXInViewport);
-      idScrollContainer.scrollTop = Math.max(0, idSourceCanvas.offsetTop + newFocusYInCanvas - focusYInViewport);
+      idScrollContainer.scrollLeft = Math.max(0, idSourceCanvas.offsetLeft + focusXInCanvas * ratio - focusXInViewport);
+      idScrollContainer.scrollTop = Math.max(0, idSourceCanvas.offsetTop + focusYInCanvas * ratio - focusYInViewport);
     }
 
     function resetIdZoom() {
@@ -2115,7 +2098,7 @@
 
     function hitTestCropHandle(canvasPos) {
       const displayScale = idSourceCanvas.width / Math.max(1, idSourceCanvas.getBoundingClientRect().width);
-      const hitRadius = 14 * displayScale;
+      const hitRadius = 18 * displayScale;
       const handles = getCropHandlesInCanvasCoords();
       for (const h of handles) {
         if (Math.hypot(canvasPos.x - h.x, canvasPos.y - h.y) <= hitRadius) {
@@ -2154,6 +2137,8 @@
 
     idSourceCanvas.addEventListener('pointerdown', (e) => {
       if (!idSourceImg) return;
+      e.preventDefault();
+      idSourceCanvas.setPointerCapture(e.pointerId);
       const p = getCanvasCoords(idSourceCanvas, e);
       const handle = hitTestCropHandle(p);
 
@@ -2186,6 +2171,7 @@
         return;
       }
 
+      e.preventDefault();
       const currX = Math.max(0, Math.min(idBaseWidth, p.x / idZoomScale));
       const currY = Math.max(0, Math.min(idBaseHeight, p.y / idZoomScale));
       const locked = document.getElementById('id-ratio-lock').checked;
@@ -2215,7 +2201,7 @@
           h: initialCropRect.h
         };
       } else if (idInteractMode === 'resize' && initialCropRect) {
-        const minSize = 20;
+        const minSize = 24;
         let left = initialCropRect.x;
         let top = initialCropRect.y;
         let right = initialCropRect.x + initialCropRect.w;
@@ -2251,6 +2237,18 @@
     });
 
     window.addEventListener('pointerup', () => {
+      if (idInteractMode === 'create' && cropRect && cropRect.w < 12 && cropRect.h < 12) {
+        // Quick tap creates a convenient movable/resizable box around tap spot
+        const bw = Math.min(idBaseWidth * 0.45, 260);
+        const bh = bw / CARD_ASPECT;
+        cropRect = {
+          x: Math.max(0, Math.min(idBaseWidth - bw, cropStart.x - bw / 2)),
+          y: Math.max(0, Math.min(idBaseHeight - bh, cropStart.y - bh / 2)),
+          w: bw,
+          h: bh
+        };
+        redrawIdSelectionOverlay();
+      }
       idInteractMode = null;
       activeResizeHandle = null;
       initialCropRect = null;
@@ -2282,11 +2280,10 @@
         idSourceCtx.lineWidth = 2.5;
         idSourceCtx.strokeRect(dx, dy, dw, dh);
 
-        // Draw 8 resize handles
         const handles = getCropHandlesInCanvasCoords();
         handles.forEach(pt => {
           idSourceCtx.beginPath();
-          idSourceCtx.rect(pt.x - 5, pt.y - 5, 10, 10);
+          idSourceCtx.rect(pt.x - 6, pt.y - 6, 12, 12);
           idSourceCtx.fillStyle = '#ffffff';
           idSourceCtx.fill();
           idSourceCtx.lineWidth = 2;
@@ -2298,7 +2295,7 @@
 
     function captureIdCrop(side) {
       if (!idSourceImg || !cropRect || cropRect.w < 8) {
-        return showToast('প্রথমে ছবির ওপর বক্স টেনে অংশ নির্বাচন করুন।', true);
+        return showToast('প্রথমে ছবির ওপর বক্স টেনে বা বসিয়ে অংশ নির্বাচন করুন।', true);
       }
       const thumb = document.getElementById(side === 'front' ? 'id-front-thumb' : 'id-back-thumb');
       thumb.width = 1011;
