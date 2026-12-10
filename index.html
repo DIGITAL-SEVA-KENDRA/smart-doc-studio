@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Smart Doc & Photo Studio | Online Document & Photo Tools</title>
+  <title>Smart Doc & Photo Studio | অনলাইন ডকুমেন্ট ও ফটো স্টুডিও</title>
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -65,7 +65,7 @@
   <div id="toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm rounded-xl bg-slate-900 text-white px-4 py-3 shadow-xl border border-slate-700 text-sm transition-all">
     <div class="flex items-center gap-2.5">
       <span id="toast-icon" class="text-emerald-400 font-bold">✓</span>
-      <span id="toast-msg">Kaj sompurno hoyeche!</span>
+      <span id="toast-msg">কাজ সম্পন্ন হয়েছে।</span>
     </div>
   </div>
 
@@ -73,7 +73,7 @@
   <div id="live-notice-bar" class="hidden bg-blue-600 text-white px-4 py-2 text-center text-xs sm:text-sm font-semibold shadow-sm relative">
     <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 pr-6">
       <span>📢</span>
-      <span id="live-notice-text">Swagotom! Apnar chobi o document ekhon sohojei online-e process korun.</span>
+      <span id="live-notice-text">স্বাগতম! আপনার ছবি ও ডকুমেন্ট এখন সহজেই অনলাইনে প্রসেস করুন।</span>
     </div>
     <button onclick="document.getElementById('live-notice-bar').classList.add('hidden')" class="absolute right-3 top-1/2 -translate-y-1/2 text-white/80 hover:text-white text-xs font-bold px-1.5 py-0.5 rounded">✕</button>
   </div>
@@ -90,9 +90,9 @@
         <div>
           <h1 class="text-xl sm:text-2xl font-bold tracking-tight flex flex-wrap items-center gap-2">
             <span id="site-title-text">Smart Doc & Photo Studio</span>
-            <span id="site-badge-text" class="text-xs font-medium bg-blue-500/20 text-blue-200 border border-blue-400/30 px-2 py-0.5 rounded-full">FREE AI TOOLS</span>
+            <span id="site-badge-text" class="text-xs font-medium bg-blue-500/20 text-blue-200 border border-blue-400/30 px-2 py-0.5 rounded-full">প্রফেশনাল টুলস</span>
           </h1>
-          <p id="site-subtitle-text" class="text-xs sm:text-sm text-slate-300">Photo porishkar, background remove, ID card A4 crop o PDF size komanor studio</p>
+          <p id="site-subtitle-text" class="text-xs sm:text-sm text-slate-300">ফটো পরিষ্কার ও ট্রান্সফর্ম, ব্যাকগ্রাউন্ড রিমুভ, আইডি কার্ড ক্রপ এবং কাস্টম পিডিএফ সাইজ টুল</p>
         </div>
       </div>
 
@@ -101,11 +101,11 @@
           <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
           </svg>
-          <span><strong>100% Nirapod:</strong> File kono server-e upload hoy na</span>
+          <span><strong>১০০% সুরক্ষিত:</strong> ফাইল কোনো সার্ভারে আপলোড হয় না</span>
         </div>
 
         <button onclick="openAdminModal()" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 border border-white/20 text-white px-3 py-1.5 rounded-xl text-xs font-semibold transition">
-          <span>🔐 Admin</span>
+          <span>🔐 অ্যাডমিন প্যানেল</span>
         </button>
       </div>
     </div>
@@ -115,153 +115,157 @@
       <div class="max-w-7xl mx-auto px-3 sm:px-4">
         <nav class="flex overflow-x-auto no-scrollbar gap-2 py-2.5" aria-label="Tool Tabs">
           <button onclick="switchTab('enhance')" id="tab-btn-enhance" class="tab-btn flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold whitespace-nowrap transition bg-blue-600 text-white shadow">
-            <span>✨ 1. Photo Porishkar, Soja & Crop</span>
+            <span>✨ ১. ফটো পরিষ্কার, সোজা ও ট্রান্সফর্ম</span>
           </button>
           <button onclick="switchTab('bgremove')" id="tab-btn-bgremove" class="tab-btn flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold whitespace-nowrap transition text-slate-300 hover:bg-white/10">
-            <span>🪪 2. Background Remove & Color</span>
+            <span>🪪 ২. ব্যাকগ্রাউন্ড রিমুভ ও কালার</span>
           </button>
           <button onclick="switchTab('idcard')" id="tab-btn-idcard" class="tab-btn flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold whitespace-nowrap transition text-slate-300 hover:bg-white/10">
-            <span>✂️ 3. Aadhar / ID Card Zoom & Crop</span>
+            <span>✂️ ৩. আধার ও আইডি কার্ড ক্রপ</span>
           </button>
           <button onclick="switchTab('pdfsize')" id="tab-btn-pdfsize" class="tab-btn flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold whitespace-nowrap transition text-slate-300 hover:bg-white/10">
-            <span>📄 4. PDF Size (Custom KB)</span>
+            <span>📄 ৪. পিডিএফ সাইজ কাস্টমাইজার</span>
           </button>
         </nav>
       </div>
     </div>
   </header>
 
+  <!-- Top Ad Slot (Impression / CPM Ready) -->
+  <div id="ad-slot-top-wrapper" class="hidden max-w-7xl w-full mx-auto px-3 sm:px-4 pt-4">
+    <div class="bg-white border border-slate-200 rounded-xl p-2.5 text-center shadow-sm">
+      <span class="block text-[10px] uppercase tracking-wider text-slate-400 mb-1">বিজ্ঞাপন</span>
+      <div id="ad-slot-top-container" class="min-h-[60px] flex items-center justify-center overflow-hidden"></div>
+    </div>
+  </div>
+
   <!-- Main Workspace Container -->
   <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-4 py-5 sm:py-6">
 
     <!-- ===================================================================== -->
-    <!-- TOOL 1: PHOTO ENHANCER, STRAIGHTEN & CROP (PHOTOSHOP STYLE)          -->
+    <!-- TOOL 1: PHOTO ENHANCER, STRAIGHTEN & 4-POINT TRANSFORM CROP           -->
     <!-- ===================================================================== -->
     <section id="panel-enhance" class="tool-panel grid grid-cols-1 lg:grid-cols-12 gap-5">
-      <!-- Left Controls -->
       <div class="lg:col-span-4 bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-5 space-y-4 h-fit">
         <div>
-          <h2 class="text-lg font-bold text-slate-900">Photo Porishkar, Soja & Crop</h2>
-          <p class="text-xs text-slate-500 mt-0.5">Banka page soja kore crop korun, extra space chara asol size-e save korun</p>
+          <h2 class="text-lg font-bold text-slate-900">ফটো পরিষ্কার, সোজা ও ট্রান্সফর্ম</h2>
+          <p class="text-xs text-slate-500 mt-0.5">চারটি কোণা নির্ধারণ করে বাঁকা পাতা বা ডকুমেন্ট সোজা করুন এবং আসল মাপে সেভ করুন</p>
         </div>
 
-        <!-- Upload Box -->
         <label class="flex flex-col items-center justify-center w-full p-4 border-2 border-dashed border-blue-300 rounded-xl bg-blue-50/50 hover:bg-blue-50 cursor-pointer transition">
-          <span class="text-sm font-semibold text-blue-700">📁 Chobi Select Korun (Click / Drop)</span>
-          <span class="text-xs text-slate-500 mt-1">JPG, PNG, WEBP</span>
+          <span class="text-sm font-semibold text-blue-700">📁 ছবি নির্বাচন করুন</span>
+          <span class="text-xs text-slate-500 mt-1">JPG, PNG, WEBP ফরম্যাট সমর্থিত</span>
           <input type="file" id="enh-upload" accept="image/*" class="hidden" />
         </label>
 
-        <!-- One-Click Smart Presets -->
         <div>
-          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Smart Auto-Fix Mode</label>
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">স্বয়ংক্রিয় প্রিসেট</label>
           <div class="grid grid-cols-2 gap-2">
             <button onclick="applyEnhancePreset('doc')" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-xs font-semibold border border-slate-200 transition text-left">
-              📄 Document Clean (B&W)
+              📄 ডকুমেন্ট ক্লিন (B&W)
             </button>
             <button onclick="applyEnhancePreset('vivid')" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-xs font-semibold border border-slate-200 transition text-left">
-              ✨ Photo Clear & Sharp
+              ✨ ছবি ক্লিয়ার ও শার্প
             </button>
             <button onclick="applyEnhancePreset('shadow')" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-xs font-semibold border border-slate-200 transition text-left">
-              ☀️ Chaya / Dark Fix
+              ☀️ ছায়া ও অন্ধকার দূর
             </button>
             <button onclick="applyEnhancePreset('original')" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-rose-50 hover:text-rose-700 text-xs font-semibold border border-slate-200 transition text-left">
-              ↺ Reset All
+              ↺ রিসেট করুন
             </button>
           </div>
         </div>
 
-        <!-- Straighten, Rotate & Crop Mode -->
         <div class="space-y-2 pt-2 border-t border-slate-100">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-slate-700">Angle Soja Korun (Straighten)</span>
+            <span class="text-xs font-bold text-slate-700">অ্যাঙ্গেল সোজা করুন</span>
             <span id="val-angle" class="text-xs font-semibold text-blue-600">0°</span>
           </div>
           <input type="range" id="enh-angle" min="-45" max="45" step="0.5" value="0" class="w-full" />
           <div class="flex gap-2 pt-1">
-            <button onclick="rotateEnhance90(-90)" class="flex-1 py-1.5 px-2 bg-slate-100 hover:bg-slate-200 rounded-lg text-xs font-semibold">↺ 90° Bame</button>
-            <button onclick="rotateEnhance90(90)" class="flex-1 py-1.5 px-2 bg-slate-100 hover:bg-slate-200 rounded-lg text-xs font-semibold">↻ 90° Dane</button>
+            <button onclick="rotateEnhance90(-90)" class="flex-1 py-1.5 px-2 bg-slate-100 hover:bg-slate-200 rounded-lg text-xs font-semibold">↺ ৯০° বামে</button>
+            <button onclick="rotateEnhance90(90)" class="flex-1 py-1.5 px-2 bg-slate-100 hover:bg-slate-200 rounded-lg text-xs font-semibold">↻ ৯০° ডানে</button>
           </div>
 
-          <!-- Crop Box Toggle & Apply -->
-          <div class="pt-2 space-y-2">
+          <div class="pt-2 space-y-2 bg-amber-50/70 border border-amber-200 rounded-xl p-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-amber-950">📐 চার কোণা ট্রান্সফর্ম ক্রপ</span>
+              <button onclick="resetTransformCorners()" class="text-[11px] font-semibold text-amber-800 hover:underline">কোণা রিসেট</button>
+            </div>
             <div class="grid grid-cols-2 gap-2">
-              <button onclick="toggleEnhCropMode()" id="btn-enh-crop-toggle" class="py-2 px-2.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 text-xs font-bold border border-amber-300 transition">
-                🔲 Crop Box On/Off
+              <button onclick="toggleTransformMode()" id="btn-transform-toggle" class="py-2 px-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold shadow transition">
+                🎯 কোণা সিলেক্ট অন
               </button>
-              <button onclick="applyEnhCrop()" class="py-2 px-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow transition">
-                ✂️ Crop & Soja Korun
+              <button onclick="applyPerspectiveTransformCrop()" class="py-2 px-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow transition">
+                ✨ ট্রান্সফর্ম ও সোজা
               </button>
             </div>
-            <p class="text-[11px] text-slate-500">
-              Tips: Angle thik kore <strong>Crop Box On</strong> korun, chobir upore box tene <strong>Crop & Soja Korun</strong> chaple oi ongshoi soja hoye crop hoye jabe.
+            <p class="text-[11px] text-amber-900 leading-relaxed">
+              চারটি হ্যান্ডেল (TL, TR, BR, BL) টেনে ডকুমেন্ট বা ছবির চার কোণায় বসান, তারপর <strong>ট্রান্সফর্ম ও সোজা</strong> চাপুন।
             </p>
           </div>
         </div>
 
-        <!-- Fine Sliders -->
         <div class="space-y-3 pt-2 border-t border-slate-100">
           <div>
             <div class="flex justify-between text-xs font-semibold mb-1">
-              <span>Alo (Brightness)</span>
+              <span>উজ্জ্বলতা (Brightness)</span>
               <span id="val-bright" class="text-blue-600">100%</span>
             </div>
             <input type="range" id="enh-bright" min="50" max="180" value="100" class="w-full" />
           </div>
           <div>
             <div class="flex justify-between text-xs font-semibold mb-1">
-              <span>Spashtota (Contrast)</span>
+              <span>কনট্রাস্ট (Contrast)</span>
               <span id="val-contrast" class="text-blue-600">100%</span>
             </div>
             <input type="range" id="enh-contrast" min="50" max="220" value="100" class="w-full" />
           </div>
           <div>
             <div class="flex justify-between text-xs font-semibold mb-1">
-              <span>Sharpness</span>
+              <span>শার্পনেস (Sharpness)</span>
               <span id="val-sharp" class="text-blue-600">0</span>
             </div>
             <input type="range" id="enh-sharp" min="0" max="100" value="0" class="w-full" />
           </div>
           <div>
             <div class="flex justify-between text-xs font-semibold mb-1">
-              <span>Color Saturation</span>
+              <span>রঙের মাত্রা (Saturation)</span>
               <span id="val-sat" class="text-blue-600">100%</span>
             </div>
             <input type="range" id="enh-sat" min="0" max="180" value="100" class="w-full" />
           </div>
         </div>
 
-        <!-- Download Buttons -->
         <div class="pt-3 border-t border-slate-100 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Download (Exact Size)</span>
-            <span id="enh-orig-dim-badge" class="text-[11px] font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-md">Original Size</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">আসল মাপে ডাউনলোড</span>
+            <span id="enh-orig-dim-badge" class="text-[11px] font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-md">আসল সাইজ</span>
           </div>
           <div class="grid grid-cols-2 gap-2">
             <button onclick="downloadEnhanced('jpg')" class="py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow transition">
-              ⬇️ Download JPG
+              ⬇️ ডাউনলোড JPG
             </button>
             <button onclick="downloadEnhanced('png')" class="py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold shadow transition">
-              ⬇️ Download PNG
+              ⬇️ ডাউনলোড PNG
             </button>
           </div>
         </div>
       </div>
 
-      <!-- Right Canvas Preview -->
       <div class="lg:col-span-8 bg-white rounded-2xl shadow-sm border border-slate-200 p-4 flex flex-col">
         <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-100">
-          <span id="enh-preview-label" class="text-sm font-bold text-slate-700">Live Preview</span>
+          <span id="enh-preview-label" class="text-sm font-bold text-slate-700">লাইভ প্রিভিউ</span>
           <button onmousedown="toggleOriginalPreview(true)" onmouseup="toggleOriginalPreview(false)" ontouchstart="toggleOriginalPreview(true)" ontouchend="toggleOriginalPreview(false)" class="px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700 select-none">
-            👁️ Chepe dhore Asol Chobi dekhun
+            👁️ চেপে ধরে আসল ছবি দেখুন
           </button>
         </div>
 
         <div class="flex-1 min-h-[340px] sm:min-h-[460px] bg-slate-100 rounded-xl flex items-center justify-center overflow-auto p-3 relative">
           <div id="enh-placeholder" class="text-center text-slate-400 p-6">
             <p class="text-4xl mb-2">🖼️</p>
-            <p class="text-sm font-semibold">Bam dik theke chobi ba document-er photo upload korun</p>
-            <p class="text-xs mt-1">Banka angle soja kore crop box diye soja o porishkar chobi paben</p>
+            <p class="text-sm font-semibold">বাম দিক থেকে ছবি বা ডকুমেন্ট আপলোড করুন</p>
+            <p class="text-xs mt-1">চার কোণা নির্ধারণ করে ট্রান্সফর্ম করলে বাঁকা ছবি সোজা হয়ে যাবে</p>
           </div>
           <canvas id="enh-canvas" class="hidden max-w-full max-h-[540px] rounded shadow-md bg-white touch-none"></canvas>
         </div>
@@ -269,87 +273,87 @@
     </section>
 
     <!-- ===================================================================== -->
-    <!-- TOOL 2: AI BACKGROUND REMOVER & COLOR CHANGER (ORIGINAL SIZE)         -->
+    <!-- TOOL 2: AI BACKGROUND REMOVER & COLOR CHANGER (SUBJECT DETECT + EDGE)  -->
     <!-- ===================================================================== -->
     <section id="panel-bgremove" class="tool-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-5">
-      <!-- Left Controls -->
       <div class="lg:col-span-4 bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-5 space-y-4 h-fit">
         <div>
-          <h2 class="text-lg font-bold text-slate-900">Background Remove & Color</h2>
-          <p class="text-xs text-slate-500 mt-0.5">Background remove kore asol chobir mapey color bodle download korun</p>
+          <h2 class="text-lg font-bold text-slate-900">ব্যাকগ্রাউন্ড রিমুভ ও কালার</h2>
+          <p class="text-xs text-slate-500 mt-0.5">সাবজেক্ট শনাক্ত করে ব্যাকগ্রাউন্ড সরান এবং আসল মাপে ডাউনলোড করুন</p>
         </div>
 
-        <!-- Upload -->
         <label class="flex flex-col items-center justify-center w-full p-4 border-2 border-dashed border-indigo-300 rounded-xl bg-indigo-50/50 hover:bg-indigo-50 cursor-pointer transition">
-          <span class="text-sm font-semibold text-indigo-700">📸 Chobi Select Korun</span>
-          <span class="text-xs text-slate-500 mt-1">JPG / PNG (Asol size bojay thakbe)</span>
+          <span class="text-sm font-semibold text-indigo-700">📸 ছবি নির্বাচন করুন</span>
+          <span class="text-xs text-slate-500 mt-1">JPG / PNG (আসল সাইজ বজায় থাকবে)</span>
           <input type="file" id="bg-upload" accept="image/*" class="hidden" />
         </label>
 
-        <!-- Auto Remove & Smart Clean -->
         <div class="space-y-2">
           <button onclick="runAutoBackgroundRemove()" id="btn-ai-bg" class="w-full py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold shadow flex items-center justify-center gap-2 transition">
-            <span>🪄 AI Auto Background Remove</span>
+            <span>🪄 এআই ব্যাকগ্রাউন্ড রিমুভ</span>
           </button>
-          <p id="ai-bg-status" class="text-xs text-slate-500 text-center">Tips: Remove-er por niche "Muchun" ba "Feran" brush diye edge nikhut korun.</p>
+          <div>
+            <div class="flex justify-between text-xs font-semibold mb-1">
+              <span>এজ স্মুথনেস ও সংবেদনশীলতা</span>
+              <span id="val-bg-smooth" class="text-indigo-600">55%</span>
+            </div>
+            <input type="range" id="bg-smoothness" min="10" max="95" value="55" oninput="document.getElementById('val-bg-smooth').textContent = this.value + '%'; if(bgOrigImage) applyMaskThresholdAndRender();" class="w-full" />
+          </div>
+          <p id="ai-bg-status" class="text-xs text-slate-500 text-center">প্রয়োজনে নিচের ব্রাশ দিয়ে প্রান্ত নিখুঁত করতে পারবেন।</p>
         </div>
 
-        <!-- Background Color Picker -->
         <div class="pt-2 border-t border-slate-100">
-          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Notun Background Color</label>
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">নতুন ব্যাকগ্রাউন্ড কালার</label>
           <div class="flex flex-wrap items-center gap-2">
-            <button onclick="setBgColor('transparent')" class="px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold checkerboard">Swachho (PNG)</button>
-            <button onclick="setBgColor('#1d4ed8')" class="w-8 h-8 rounded-lg bg-blue-700 border-2 border-white shadow ring-1 ring-slate-300" title="Passport Blue"></button>
-            <button onclick="setBgColor('#0284c7')" class="w-8 h-8 rounded-lg bg-sky-600 border-2 border-white shadow ring-1 ring-slate-300" title="Sky Blue"></button>
-            <button onclick="setBgColor('#ffffff')" class="w-8 h-8 rounded-lg bg-white border-2 border-slate-300 shadow" title="Pure White"></button>
-            <button onclick="setBgColor('#e2e8f0')" class="w-8 h-8 rounded-lg bg-slate-200 border-2 border-white shadow ring-1 ring-slate-300" title="Light Grey"></button>
-            <button onclick="setBgColor('#dc2626')" class="w-8 h-8 rounded-lg bg-red-600 border-2 border-white shadow ring-1 ring-slate-300" title="Red"></button>
-            <input type="color" id="bg-custom-color" value="#1d4ed8" onchange="setBgColor(this.value)" class="w-9 h-8 rounded cursor-pointer border border-slate-300" title="Custom Color" />
+            <button onclick="setBgColor('transparent')" class="px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold checkerboard">স্বচ্ছ (PNG)</button>
+            <button onclick="setBgColor('#1d4ed8')" class="w-8 h-8 rounded-lg bg-blue-700 border-2 border-white shadow ring-1 ring-slate-300" title="পাসপোর্ট ব্লু"></button>
+            <button onclick="setBgColor('#0284c7')" class="w-8 h-8 rounded-lg bg-sky-600 border-2 border-white shadow ring-1 ring-slate-300" title="স্কাই ব্লু"></button>
+            <button onclick="setBgColor('#ffffff')" class="w-8 h-8 rounded-lg bg-white border-2 border-slate-300 shadow" title="সাদা"></button>
+            <button onclick="setBgColor('#e2e8f0')" class="w-8 h-8 rounded-lg bg-slate-200 border-2 border-white shadow ring-1 ring-slate-300" title="হালকা ধূসর"></button>
+            <button onclick="setBgColor('#dc2626')" class="w-8 h-8 rounded-lg bg-red-600 border-2 border-white shadow ring-1 ring-slate-300" title="লাল"></button>
+            <input type="color" id="bg-custom-color" value="#1d4ed8" onchange="setBgColor(this.value)" class="w-9 h-8 rounded cursor-pointer border border-slate-300" title="কাস্টম কালার" />
           </div>
         </div>
 
-        <!-- Manual Touch-Up Brush -->
         <div class="pt-2 border-t border-slate-100 space-y-2">
-          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">Manual Touch-Up Brush</label>
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">ম্যানুয়াল ব্রাশ</label>
           <div class="grid grid-cols-3 gap-1.5">
-            <button onclick="setBrushMode('none')" id="brush-none" class="py-1.5 px-2 rounded-lg text-xs font-bold bg-indigo-600 text-white">✋ Off</button>
-            <button onclick="setBrushMode('erase')" id="brush-erase" class="py-1.5 px-2 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">🧹 Muchun</button>
-            <button onclick="setBrushMode('restore')" id="brush-restore" class="py-1.5 px-2 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">🖌️ Feran</button>
+            <button onclick="setBrushMode('none')" id="brush-none" class="py-1.5 px-2 rounded-lg text-xs font-bold bg-indigo-600 text-white">✋ বন্ধ</button>
+            <button onclick="setBrushMode('erase')" id="brush-erase" class="py-1.5 px-2 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">🧹 মুছুন</button>
+            <button onclick="setBrushMode('restore')" id="brush-restore" class="py-1.5 px-2 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">🖌️ ফেরান</button>
           </div>
           <div>
             <div class="flex justify-between text-xs font-semibold mb-1">
-              <span>Brush Size</span>
-              <span id="val-brush-size" class="text-indigo-600">24px</span>
+              <span>ব্রাশের সাইজ</span>
+              <span id="val-brush-size" class="text-indigo-600">20px</span>
             </div>
-            <input type="range" id="bg-brush-size" min="5" max="80" value="24" class="w-full" />
+            <input type="range" id="bg-brush-size" min="4" max="80" value="20" class="w-full" />
           </div>
         </div>
 
-        <!-- Export in Exact Original Dimensions -->
         <div class="pt-2 border-t border-slate-100 space-y-2">
           <div class="flex items-center justify-between">
-            <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">Asol Size-e Download</label>
-            <span id="bg-orig-dim-badge" class="text-[11px] font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-md">Original Size</span>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">আসল মাপে ডাউনলোড</label>
+            <span id="bg-orig-dim-badge" class="text-[11px] font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-md">আসল সাইজ</span>
           </div>
           <div class="grid grid-cols-2 gap-2">
-            <button onclick="downloadBgImage('png')" class="py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold shadow transition">⬇️ Download PNG</button>
-            <button onclick="downloadBgImage('jpg')" class="py-2.5 px-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow transition">⬇️ Download JPG</button>
+            <button onclick="downloadBgImage('png')" class="py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold shadow transition">⬇️ ডাউনলোড PNG</button>
+            <button onclick="downloadBgImage('jpg')" class="py-2.5 px-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow transition">⬇️ ডাউনলোড JPG</button>
           </div>
         </div>
       </div>
 
-      <!-- Right Preview -->
       <div class="lg:col-span-8 bg-white rounded-2xl shadow-sm border border-slate-200 p-4 flex flex-col">
         <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-100">
-          <span class="text-sm font-bold text-slate-700">Background Preview</span>
-          <button onclick="resetBgMask()" class="text-xs font-semibold text-rose-600 hover:underline">Reset Mask</button>
+          <span class="text-sm font-bold text-slate-700">ব্যাকগ্রাউন্ড প্রিভিউ</span>
+          <button onclick="resetBgMask()" class="text-xs font-semibold text-rose-600 hover:underline">মাস্ক রিসেট</button>
         </div>
 
         <div class="flex-1 min-h-[340px] sm:min-h-[460px] checkerboard rounded-xl flex items-center justify-center overflow-auto p-3">
           <div id="bg-placeholder" class="text-center text-slate-500 bg-white/90 p-6 rounded-2xl shadow-sm">
             <p class="text-4xl mb-2">🖼️</p>
-            <p class="text-sm font-semibold">Jekono chobi upload korun</p>
-            <p class="text-xs mt-1">Auto remove + brush diye edge fix kore asol size-e download korun</p>
+            <p class="text-sm font-semibold">যেকোনো ছবি আপলোড করুন</p>
+            <p class="text-xs mt-1">সাবজেক্ট শনাক্তকরণ ও ব্রাশের সাহায্যে ব্যাকগ্রাউন্ড রিমুভ করে আসল সাইজে সেভ করুন</p>
           </div>
           <canvas id="bg-canvas" class="hidden max-w-full max-h-[540px] rounded shadow-md cursor-crosshair touch-none"></canvas>
         </div>
@@ -357,109 +361,101 @@
     </section>
 
     <!-- ===================================================================== -->
-    <!-- TOOL 3: AADHAR / ID CARD ZOOM, CROP & A4 PRINT LAYOUT                 -->
+    <!-- TOOL 3: AADHAR / ID MAKER ZOOM AT CURSOR & CROP                       -->
     <!-- ===================================================================== -->
     <section id="panel-idcard" class="tool-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-5">
-      <!-- Left Controls -->
       <div class="lg:col-span-4 bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-5 space-y-4 h-fit">
         <div>
-          <h2 class="text-lg font-bold text-slate-900">Aadhar / ID Card Zoom & Crop</h2>
-          <p class="text-xs text-slate-500 mt-0.5">Zoom kore nikhut vabe Front o Back crop kore A4 print korun</p>
+          <h2 class="text-lg font-bold text-slate-900">আধার ও আইডি কার্ড ক্রপ</h2>
+          <p class="text-xs text-slate-500 mt-0.5">নির্দিষ্ট স্থানে জুম করে সামনের ও পেছনের অংশ ক্রপ করুন এবং এ-ফোর প্রিন্ট নিন</p>
         </div>
 
-        <!-- Step 1: Upload Source -->
         <div class="space-y-2">
-          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">Dhap 1: Aadhar PDF ba Card-er Chobi</label>
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">ধাপ ১: পিডিএফ বা কার্ডের ছবি</label>
           <label class="flex flex-col items-center justify-center w-full p-3.5 border-2 border-dashed border-emerald-300 rounded-xl bg-emerald-50/50 hover:bg-emerald-50 cursor-pointer transition">
-            <span class="text-sm font-semibold text-emerald-800">📄 PDF othoba Chobi Select Korun</span>
-            <span class="text-xs text-slate-500 mt-0.5">e-Aadhaar PDF ba Front/Back Photo</span>
+            <span class="text-sm font-semibold text-emerald-800">📄 পিডিএফ অথবা ছবি নির্বাচন করুন</span>
+            <span class="text-xs text-slate-500 mt-0.5">ই-আধার পিডিএফ বা কার্ডের ছবি</span>
             <input type="file" id="id-upload" accept="image/*,application/pdf" class="hidden" />
           </label>
 
-          <!-- PDF Password Input -->
           <div id="pdf-pass-box" class="hidden bg-amber-50 border border-amber-200 rounded-xl p-3 space-y-2">
-            <p class="text-xs font-semibold text-amber-900">🔒 Ei PDF-e password dewa ache:</p>
+            <p class="text-xs font-semibold text-amber-900">🔒 এই পিডিএফ-টিতে পাসওয়ার্ড রয়েছে:</p>
             <div class="flex gap-2">
-              <input type="text" id="id-pdf-password" placeholder="Password likhun..." class="flex-1 rounded-lg border border-amber-300 px-2.5 py-1.5 text-xs" />
-              <button onclick="unlockAndRenderIdPdf()" class="px-3 py-1.5 rounded-lg bg-amber-600 text-white text-xs font-bold">Khulun</button>
+              <input type="text" id="id-pdf-password" placeholder="পাসওয়ার্ড লিখুন..." class="flex-1 rounded-lg border border-amber-300 px-2.5 py-1.5 text-xs" />
+              <button onclick="unlockAndRenderIdPdf()" class="px-3 py-1.5 rounded-lg bg-amber-600 text-white text-xs font-bold">খুলুন</button>
             </div>
           </div>
 
-          <!-- PDF Page Selector -->
           <div id="id-pdf-pages" class="hidden flex items-center gap-2 text-xs">
-            <span class="font-semibold">PDF Page:</span>
+            <span class="font-semibold">পিডিএফ পৃষ্ঠা:</span>
             <select id="id-page-select" onchange="renderSelectedIdPdfPage()" class="rounded-lg border border-slate-300 px-2 py-1"></select>
           </div>
         </div>
 
-        <!-- Zoom Controls for Accurate Cropping -->
         <div class="pt-2 border-t border-slate-100 space-y-2">
           <div class="flex items-center justify-between">
-            <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">Zoom Control</label>
-            <span id="id-zoom-label" class="text-xs font-bold text-emerald-700">100%</span>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">জুম নিয়ন্ত্রণ</label>
+            <span id="id-zoom-label" class="text-xs font-bold text-emerald-700">১০০%</span>
           </div>
           <div class="grid grid-cols-3 gap-2">
-            <button onclick="adjustIdZoom(-0.25)" class="py-1.5 px-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold">🔍- Zoom Out</button>
-            <button onclick="adjustIdZoom(0.25)" class="py-1.5 px-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold">🔍+ Zoom In</button>
-            <button onclick="resetIdZoom()" class="py-1.5 px-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold">↺ 100%</button>
+            <button onclick="zoomIdAtPoint(-0.25)" class="py-1.5 px-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold">🔍- জুম আউট</button>
+            <button onclick="zoomIdAtPoint(0.25)" class="py-1.5 px-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold">🔍+ জুম ইন</button>
+            <button onclick="resetIdZoom()" class="py-1.5 px-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold">↺ ফিট</button>
           </div>
+          <p class="text-[11px] text-slate-500">মাউস হুইল বা কার্সার অনুযায়ী যে স্থানে ক্রপ করবেন সেখানেই জুম ফোকাস থাকবে।</p>
         </div>
 
-        <!-- Step 2: Crop Side Selection -->
         <div class="pt-2 border-t border-slate-100 space-y-2">
-          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">Dhap 2: Box Tene Crop & Save</label>
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">ধাপ ২: বক্স টেনে অংশ সংরক্ষণ</label>
           <div class="grid grid-cols-2 gap-2">
             <button onclick="captureIdCrop('front')" class="py-2 px-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow">
-              ✂️ Front Save
+              ✂️ সামনের অংশ সেভ
             </button>
             <button onclick="captureIdCrop('back')" class="py-2 px-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow">
-              ✂️ Back Save
+              ✂️ পেছনের অংশ সেভ
             </button>
           </div>
           <label class="inline-flex items-center gap-2 text-xs text-slate-600 cursor-pointer pt-1">
             <input type="checkbox" id="id-ratio-lock" checked class="rounded text-blue-600" />
-            <span>Standard ID Card Ratio Lock (85.6mm × 54mm)</span>
+            <span>স্ট্যান্ডার্ড আইডি কার্ড অনুপাত লক (৮৫.৬মিমি × ৫৪মিমি)</span>
           </label>
         </div>
 
-        <!-- Cropped Thumbnails Preview -->
         <div class="grid grid-cols-2 gap-2 pt-1">
           <div class="border border-slate-200 rounded-xl p-2 bg-slate-50 text-center">
-            <span class="block text-[11px] font-bold text-slate-500 mb-1">Front Side</span>
+            <span class="block text-[11px] font-bold text-slate-500 mb-1">সামনের অংশ (Front)</span>
             <canvas id="id-front-thumb" class="w-full h-20 object-contain bg-white rounded border border-slate-200"></canvas>
           </div>
           <div class="border border-slate-200 rounded-xl p-2 bg-slate-50 text-center">
-            <span class="block text-[11px] font-bold text-slate-500 mb-1">Back Side</span>
+            <span class="block text-[11px] font-bold text-slate-500 mb-1">পেছনের অংশ (Back)</span>
             <canvas id="id-back-thumb" class="w-full h-20 object-contain bg-white rounded border border-slate-200"></canvas>
           </div>
         </div>
 
-        <!-- Step 3: Export A4 Print Layout -->
         <div class="pt-2 border-t border-slate-100 space-y-2">
-          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">Dhap 3: A4 Print Download</label>
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">ধাপ ৩: এ-ফোর প্রিন্ট ডাউনলোড</label>
           <div class="grid grid-cols-2 gap-2">
             <button onclick="exportIdA4('jpg')" class="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow">
-              ⬇️ A4 Image (JPG)
+              ⬇️ এ-ফোর ছবি (JPG)
             </button>
             <button onclick="exportIdA4('pdf')" class="py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold shadow">
-              📄 A4 PDF
+              📄 এ-ফোর পিডিএফ
             </button>
           </div>
         </div>
       </div>
 
-      <!-- Right Crop Workspace -->
       <div class="lg:col-span-8 bg-white rounded-2xl shadow-sm border border-slate-200 p-4 flex flex-col">
         <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-slate-100">
-          <span class="text-sm font-bold text-slate-700">Card Crop Area (Zoom kore mouse/finger diye box tanun)</span>
-          <span class="text-xs text-slate-500">Mouse wheel diyeo zoom korte parben</span>
+          <span class="text-sm font-bold text-slate-700">কার্ড সিলেকশন এরিয়া (যে স্থানে ক্রপ করবেন সেখানে জুম করে বক্স টানুন)</span>
+          <span class="text-xs text-slate-500">জুম করার পর অংশ নির্বাচন করে সেভ করুন</span>
         </div>
 
-        <div id="id-scroll-container" class="flex-1 min-h-[340px] sm:min-h-[460px] bg-slate-100 rounded-xl flex items-center justify-center overflow-auto p-3">
-          <div id="id-placeholder" class="text-center text-slate-400 p-6">
+        <div id="id-scroll-container" class="flex-1 min-h-[340px] sm:min-h-[460px] bg-slate-100 rounded-xl overflow-auto p-3 relative">
+          <div id="id-placeholder" class="h-full flex flex-col items-center justify-center text-center text-slate-400 p-6">
             <p class="text-4xl mb-2">✂️</p>
-            <p class="text-sm font-semibold">Aadhar PDF ba ID card-er chobi upload korun</p>
-            <p class="text-xs mt-1">Zoom kore nikhut vabe Front ebong Back select kore save korun</p>
+            <p class="text-sm font-semibold">আধার পিডিএফ বা আইডি কার্ডের ছবি আপলোড করুন</p>
+            <p class="text-xs mt-1">নির্দিষ্ট স্থানে জুম করে সামনের ও পেছনের অংশ আলাদাভাবে সেভ করুন</p>
           </div>
           <canvas id="id-source-canvas" class="hidden rounded shadow-md bg-white cursor-crosshair touch-none"></canvas>
         </div>
@@ -472,51 +468,51 @@
     <section id="panel-pdfsize" class="tool-panel hidden max-w-3xl mx-auto">
       <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-7 space-y-5">
         <div class="border-b border-slate-100 pb-4">
-          <h2 class="text-xl font-bold text-slate-900">PDF Size Komano & Custom KB</h2>
-          <p class="text-sm text-slate-500 mt-1">Apnar pochondomoto KB size-e PDF convert korun</p>
+          <h2 class="text-xl font-bold text-slate-900">পিডিএফ সাইজ কাস্টমাইজার</h2>
+          <p class="text-sm text-slate-500 mt-1">আপনার নির্ধারিত KB সাইজ অনুযায়ী পিডিএফ ফাইল তৈরি করুন</p>
         </div>
 
         <label class="flex flex-col items-center justify-center w-full p-6 border-2 border-dashed border-blue-300 rounded-2xl bg-blue-50/40 hover:bg-blue-50 cursor-pointer transition">
-          <span class="text-base font-bold text-blue-700">📄 PDF File Select Korun</span>
-          <span id="pdf-selected-name" class="text-xs text-slate-500 mt-1">Jekono size-er PDF upload korun</span>
+          <span class="text-base font-bold text-blue-700">📄 পিডিএফ ফাইল নির্বাচন করুন</span>
+          <span id="pdf-selected-name" class="text-xs text-slate-500 mt-1">যেকোনো সাইজের পিডিএফ আপলোড করুন</span>
           <input type="file" id="pdf-compress-upload" accept="application/pdf" class="hidden" />
         </label>
 
         <div id="pdf-info-card" class="hidden grid grid-cols-2 sm:grid-cols-3 gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200 text-center">
           <div>
-            <span class="block text-xs text-slate-500">Asol Size</span>
+            <span class="block text-xs text-slate-500">আসল সাইজ</span>
             <span id="pdf-orig-size" class="text-base font-bold text-slate-800">-</span>
           </div>
           <div>
-            <span class="block text-xs text-slate-500">Mot Page</span>
+            <span class="block text-xs text-slate-500">মোট পৃষ্ঠা</span>
             <span id="pdf-page-count" class="text-base font-bold text-slate-800">-</span>
           </div>
           <div class="col-span-2 sm:col-span-1">
-            <span class="block text-xs text-slate-500">Target Size</span>
-            <span id="pdf-target-display" class="text-base font-bold text-blue-600">100 KB</span>
+            <span class="block text-xs text-slate-500">টার্গেট সাইজ</span>
+            <span id="pdf-target-display" class="text-base font-bold text-blue-600">১০০ KB</span>
           </div>
         </div>
 
         <div class="space-y-3">
-          <label class="block text-sm font-bold text-slate-700">Koto KB-er moddhe PDF chan ta likhun:</label>
+          <label class="block text-sm font-bold text-slate-700">কাঙ্ক্ষিত সাইজ (KB) লিখুন:</label>
           <div class="flex flex-wrap items-center gap-2">
             <div class="relative flex-1 min-w-[160px]">
               <input type="number" id="pdf-target-kb" value="100" min="15" max="10000" oninput="document.getElementById('pdf-target-display').textContent = this.value + ' KB'" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-base font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500" />
               <span class="absolute right-4 top-3 text-xs font-bold text-slate-400">KB</span>
             </div>
-            <button onclick="setTargetKb(50)" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold">50 KB</button>
-            <button onclick="setTargetKb(100)" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold">100 KB</button>
-            <button onclick="setTargetKb(200)" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold">200 KB</button>
-            <button onclick="setTargetKb(500)" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold">500 KB</button>
+            <button onclick="setTargetKb(50)" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold">৫০ KB</button>
+            <button onclick="setTargetKb(100)" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold">১০০ KB</button>
+            <button onclick="setTargetKb(200)" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold">২০০ KB</button>
+            <button onclick="setTargetKb(500)" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold">৫০০ KB</button>
           </div>
         </div>
 
         <button onclick="compressPdfToTargetSize()" id="btn-compress-pdf" class="w-full py-3.5 px-5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-base font-bold shadow-lg shadow-blue-600/20 transition">
-          ⚡ Custom Size-e PDF Toiri Korun (Convert)
+          ⚡ কাস্টম সাইজে পিডিএফ তৈরি করুন
         </button>
 
         <div id="pdf-progress-box" class="hidden bg-blue-50 border border-blue-200 rounded-xl p-4 text-center space-y-2">
-          <p id="pdf-progress-text" class="text-sm font-semibold text-blue-800">Process hocche...</p>
+          <p id="pdf-progress-text" class="text-sm font-semibold text-blue-800">প্রসেস হচ্ছে...</p>
           <div class="w-full bg-blue-200 rounded-full h-2 overflow-hidden">
             <div id="pdf-progress-bar" class="bg-blue-600 h-2 rounded-full transition-all duration-300" style="width: 25%"></div>
           </div>
@@ -524,21 +520,29 @@
 
         <div id="pdf-result-box" class="hidden bg-emerald-50 border border-emerald-200 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
-            <span class="inline-block text-xs font-bold bg-emerald-600 text-white px-2.5 py-0.5 rounded-full mb-1">Toiri Hoyeche!</span>
-            <p class="text-sm text-slate-700">Notun File Size: <strong id="pdf-final-size" class="text-emerald-800 text-lg">-</strong></p>
+            <span class="inline-block text-xs font-bold bg-emerald-600 text-white px-2.5 py-0.5 rounded-full mb-1">সফলভাবে তৈরি হয়েছে</span>
+            <p class="text-sm text-slate-700">নতুন ফাইলের সাইজ: <strong id="pdf-final-size" class="text-emerald-800 text-lg">-</strong></p>
           </div>
           <a id="pdf-download-link" href="#" download="compressed_document.pdf" class="w-full sm:w-auto text-center py-3 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow">
-            ⬇️ Download PDF
+            ⬇️ পিডিএফ ডাউনলোড করুন
           </a>
         </div>
       </div>
     </section>
 
+    <!-- Bottom Ad Slot (Impression / CPM Ready) -->
+    <div id="ad-slot-bottom-wrapper" class="hidden mt-6">
+      <div class="bg-white border border-slate-200 rounded-xl p-2.5 text-center shadow-sm">
+        <span class="block text-[10px] uppercase tracking-wider text-slate-400 mb-1">বিজ্ঞাপন</span>
+        <div id="ad-slot-bottom-container" class="min-h-[60px] flex items-center justify-center overflow-hidden"></div>
+      </div>
+    </div>
+
   </main>
 
   <!-- Footer -->
   <footer class="bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-500">
-    <p id="site-footer-text">Smart Doc & Photo Studio — 100% Client-Side Utility | GitHub Pages Ready</p>
+    <p id="site-footer-text">Smart Doc & Photo Studio — সম্পূর্ণ ব্রাউজার-ভিত্তিক প্রফেশনাল ইউটিলিটি | GitHub Pages Ready</p>
   </footer>
 
   <!-- ======================================================================= -->
@@ -549,127 +553,146 @@
       <div class="bg-slate-900 text-white px-5 py-4 flex items-center justify-between">
         <div class="flex items-center gap-2">
           <span class="text-lg">🛠️</span>
-          <h3 class="font-bold text-base sm:text-lg">Admin Control Panel</h3>
+          <h3 class="font-bold text-base sm:text-lg">অ্যাডমিন কন্ট্রোল প্যানেল</h3>
         </div>
-        <button onclick="closeAdminModal()" class="text-slate-300 hover:text-white text-sm font-bold px-2.5 py-1 rounded-lg bg-white/10">✕ Bondho</button>
+        <button onclick="closeAdminModal()" class="text-slate-300 hover:text-white text-sm font-bold px-2.5 py-1 rounded-lg bg-white/10">✕ বন্ধ করুন</button>
       </div>
 
       <div id="admin-login-view" class="p-6 space-y-4">
-        <p class="text-sm text-slate-600">Admin password din (Default: <code class="bg-slate-100 px-1.5 py-0.5 rounded font-mono text-xs">admin123</code>)</p>
+        <p class="text-sm text-slate-600">অ্যাডমিন প্যানেলে প্রবেশ করতে পাসওয়ার্ড দিন (ডিফল্ট: <code class="bg-slate-100 px-1.5 py-0.5 rounded font-mono text-xs">admin123</code>)</p>
         <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">Password</label>
-          <input type="password" id="admin-pass-input" onkeydown="if(event.key==='Enter') verifyAdminLogin()" placeholder="Password likhun..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          <label class="block text-xs font-bold text-slate-700 mb-1">পাসওয়ার্ড</label>
+          <input type="password" id="admin-pass-input" onkeydown="if(event.key==='Enter') verifyAdminLogin()" placeholder="পাসওয়ার্ড লিখুন..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
         </div>
         <button onclick="verifyAdminLogin()" class="w-full py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold shadow">
-          🔓 Login Korun
+          🔓 লগইন করুন
         </button>
       </div>
 
       <div id="admin-dashboard-view" class="hidden p-5 sm:p-6 space-y-5 max-h-[80vh] overflow-y-auto">
-        <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4 space-y-3">
+        <!-- Ad Monetization Settings -->
+        <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-4 space-y-3">
           <div class="flex items-center justify-between">
-            <h4 class="text-sm font-bold text-blue-950">📢 1. Live Notification Banner</h4>
-            <label class="inline-flex items-center gap-2 text-xs font-bold text-blue-900 cursor-pointer">
-              <input type="checkbox" id="adm-notice-enabled" class="rounded text-blue-600 w-4 h-4" />
-              <span>Notice Chalu</span>
+            <h4 class="text-sm font-bold text-amber-950">💰 বিজ্ঞাপন ও মনিটাইজেশন (CPM / Banner)</h4>
+            <label class="inline-flex items-center gap-2 text-xs font-bold text-amber-950 cursor-pointer">
+              <input type="checkbox" id="adm-ads-enabled" class="rounded text-amber-600 w-4 h-4" />
+              <span>অ্যাড সক্রিয়</span>
             </label>
           </div>
           <div>
-            <label class="block text-xs font-semibold text-slate-700 mb-1">Notification Message</label>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">উপরের বিজ্ঞাপন কোড (HTML / Script)</label>
+            <textarea id="adm-ad-top-code" rows="2" placeholder="AdSense বা CPM ব্যানার কোড এখানে পেস্ট করুন..." class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs font-mono bg-white"></textarea>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">নিচের বিজ্ঞাপন কোড (HTML / Script)</label>
+            <textarea id="adm-ad-bottom-code" rows="2" placeholder="নিচের ব্যানার বা CPM স্ক্রিপ্ট এখানে পেস্ট করুন..." class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs font-mono bg-white"></textarea>
+          </div>
+        </div>
+
+        <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <h4 class="text-sm font-bold text-blue-950">📢 লাইভ নোটিফিকেশন ব্যানার</h4>
+            <label class="inline-flex items-center gap-2 text-xs font-bold text-blue-900 cursor-pointer">
+              <input type="checkbox" id="adm-notice-enabled" class="rounded text-blue-600 w-4 h-4" />
+              <span>নোটিশ সক্রিয়</span>
+            </label>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">নোটিফিকেশন বার্তা</label>
             <input type="text" id="adm-notice-text" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm bg-white" />
           </div>
           <div class="flex items-center gap-3">
-            <span class="text-xs font-semibold text-slate-700">Banner Color:</span>
+            <span class="text-xs font-semibold text-slate-700">ব্যানারের রঙ:</span>
             <select id="adm-notice-color" class="rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs bg-white font-semibold">
-              <option value="bg-blue-600">Blue</option>
-              <option value="bg-emerald-600">Green</option>
-              <option value="bg-rose-600">Red</option>
-              <option value="bg-amber-600">Amber</option>
-              <option value="bg-slate-900">Dark</option>
+              <option value="bg-blue-600">নীল (Blue)</option>
+              <option value="bg-emerald-600">সবুজ (Green)</option>
+              <option value="bg-rose-600">লাল (Red)</option>
+              <option value="bg-amber-600">হলুদ-কমলা (Amber)</option>
+              <option value="bg-slate-900">ডার্ক (Dark)</option>
             </select>
           </div>
         </div>
 
         <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-3">
-          <h4 class="text-sm font-bold text-slate-900">🎨 2. Website Interface & Branding</h4>
+          <h4 class="text-sm font-bold text-slate-900">🎨 ওয়েবসাইট ইন্টারফেস ও ব্র্যান্ডিং</h4>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Site / Shop Name</label>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">ওয়েবসাইট / স্টুডিওর নাম</label>
               <input type="text" id="adm-site-title" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm bg-white" />
             </div>
             <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Badge Text</label>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">ব্যাজ টেক্সট</label>
               <input type="text" id="adm-site-badge" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm bg-white" />
             </div>
           </div>
           <div>
-            <label class="block text-xs font-semibold text-slate-700 mb-1">Subtitle</label>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">সাবটাইটেল</label>
             <input type="text" id="adm-site-subtitle" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm bg-white" />
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Theme Color</label>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">থিম কালার</label>
               <select id="adm-theme-preset" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs font-semibold bg-white">
-                <option value="blue">Royal Blue</option>
-                <option value="emerald">Emerald Green</option>
-                <option value="indigo">Deep Indigo</option>
-                <option value="rose">Crimson Rose</option>
-                <option value="slate">Classic Dark Slate</option>
+                <option value="blue">রয়্যাল ব্লু</option>
+                <option value="emerald">এমারেল্ড গ্রিন</option>
+                <option value="indigo">ডিপ ইন্ডিগো</option>
+                <option value="rose">ক্রিমসন রোজ</option>
+                <option value="slate">ক্লাসিক ডার্ক স্লেট</option>
               </select>
             </div>
             <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Page Background</label>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">পেজ ব্যাকগ্রাউন্ড</label>
               <select id="adm-bg-tone" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs font-semibold bg-white">
-                <option value="#f1f5f9">Soft Slate</option>
-                <option value="#eff6ff">Ice Blue</option>
-                <option value="#ecfdf5">Mint</option>
-                <option value="#ffffff">Pure White</option>
+                <option value="#f1f5f9">সফট স্লেট</option>
+                <option value="#eff6ff">আইস ব্লু</option>
+                <option value="#ecfdf5">মিন্ট</option>
+                <option value="#ffffff">পিওর হোয়াইট</option>
               </select>
             </div>
           </div>
           <div>
-            <label class="block text-xs font-semibold text-slate-700 mb-1">Footer Text</label>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">ফুটার টেক্সট</label>
             <input type="text" id="adm-footer-text" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm bg-white" />
           </div>
         </div>
 
         <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-2">
-          <h4 class="text-sm font-bold text-slate-900">🧩 3. Tools Visibility</h4>
+          <h4 class="text-sm font-bold text-slate-900">🧩 টুলস দৃশ্যমানতা</h4>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-semibold text-slate-700">
             <label class="flex items-center gap-2 bg-white p-2 rounded-lg border border-slate-200">
               <input type="checkbox" id="adm-tool-enhance" checked />
-              <span>1. Photo Enhance & Crop</span>
+              <span>১. ফটো পরিষ্কার, সোজা ও ট্রান্সফর্ম</span>
             </label>
             <label class="flex items-center gap-2 bg-white p-2 rounded-lg border border-slate-200">
               <input type="checkbox" id="adm-tool-bgremove" checked />
-              <span>2. Background Remove</span>
+              <span>২. ব্যাকগ্রাউন্ড রিমুভ ও কালার</span>
             </label>
             <label class="flex items-center gap-2 bg-white p-2 rounded-lg border border-slate-200">
               <input type="checkbox" id="adm-tool-idcard" checked />
-              <span>3. Aadhar / ID Zoom & Crop</span>
+              <span>৩. আধার ও আইডি কার্ড ক্রপ</span>
             </label>
             <label class="flex items-center gap-2 bg-white p-2 rounded-lg border border-slate-200">
               <input type="checkbox" id="adm-tool-pdfsize" checked />
-              <span>4. PDF Size (Custom KB)</span>
+              <span>৪. পিডিএফ সাইজ কাস্টমাইজার</span>
             </label>
           </div>
         </div>
 
         <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <h4 class="text-xs font-bold text-slate-800">🔑 New Admin Password (Optional)</h4>
-            <p class="text-[11px] text-slate-500">Likle notun password save hoye jabe</p>
+            <h4 class="text-xs font-bold text-slate-800">🔑 নতুন অ্যাডমিন পাসওয়ার্ড (ঐচ্ছিক)</h4>
+            <p class="text-[11px] text-slate-500">লিখলে নতুন পাসওয়ার্ড সংরক্ষিত হবে</p>
           </div>
-          <input type="text" id="adm-new-pass" placeholder="Notun password..." class="rounded-lg border border-slate-300 px-3 py-1.5 text-xs bg-white sm:w-48" />
+          <input type="text" id="adm-new-pass" placeholder="নতুন পাসওয়ার্ড..." class="rounded-lg border border-slate-300 px-3 py-1.5 text-xs bg-white sm:w-48" />
         </div>
 
         <div class="pt-2 border-t border-slate-200 space-y-2.5">
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
             <button onclick="saveAdminSettings(true)" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow transition">
-              💾 Save & Live Update
+              💾 সেভ ও লাইভ আপডেট
             </button>
             <button onclick="exportUpdatedHtmlForGithub()" class="py-3 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-bold shadow transition">
-              ⬇️ Download index.html (GitHub)
+              ⬇️ index.html ডাউনলোড (GitHub)
             </button>
           </div>
         </div>
@@ -683,15 +706,18 @@
   <script id="site-default-config" type="application/json">
     {
       "adminPass": "admin123",
+      "adsEnabled": false,
+      "adTopCode": "",
+      "adBottomCode": "",
       "noticeEnabled": false,
-      "noticeText": "Swagotom! Apnar chobi o document ekhon sohojei online-e process korun.",
+      "noticeText": "স্বাগতম! আপনার ছবি ও ডকুমেন্ট এখন সহজেই অনলাইনে প্রসেস করুন।",
       "noticeColor": "bg-blue-600",
       "siteTitle": "Smart Doc & Photo Studio",
-      "siteBadge": "FREE AI TOOLS",
-      "siteSubtitle": "Photo porishkar, background remove, ID card A4 crop o PDF size komanor studio",
+      "siteBadge": "প্রফেশনাল টুলস",
+      "siteSubtitle": "ফটো পরিষ্কার ও ট্রান্সফর্ম, ব্যাকগ্রাউন্ড রিমুভ, আইডি কার্ড ক্রপ এবং কাস্টম পিডিএফ সাইজ টুল",
       "themePreset": "blue",
       "bgTone": "#f1f5f9",
-      "footerText": "Smart Doc & Photo Studio — 100% Client-Side Utility | GitHub Pages Ready",
+      "footerText": "Smart Doc & Photo Studio — সম্পূর্ণ ব্রাউজার-ভিত্তিক প্রফেশনাল ইউটিলিটি | GitHub Pages Ready",
       "tools": {
         "enhance": true,
         "bgremove": true,
@@ -719,9 +745,9 @@
     }
 
     // =========================================================================
-    // ADMIN ENGINE
+    // ADMIN ENGINE & AD SLOT INJECTION
     // =========================================================================
-    const STORAGE_KEY = 'smart_doc_studio_admin_cfg_v1';
+    const STORAGE_KEY = 'smart_doc_studio_admin_cfg_v2';
     let currentSiteConfig = null;
     let isAdminAuthenticated = false;
 
@@ -731,18 +757,47 @@
       } catch (e) {
         return {
           adminPass: 'admin123',
+          adsEnabled: false,
+          adTopCode: '',
+          adBottomCode: '',
           noticeEnabled: false,
           noticeText: '',
           noticeColor: 'bg-blue-600',
           siteTitle: 'Smart Doc & Photo Studio',
-          siteBadge: 'FREE AI TOOLS',
-          siteSubtitle: 'Photo porishkar, background remove, ID card A4 crop o PDF size komanor studio',
+          siteBadge: 'প্রফেশনাল টুলস',
+          siteSubtitle: 'ফটো পরিষ্কার ও ট্রান্সফর্ম, ব্যাকগ্রাউন্ড রিমুভ, আইডি কার্ড ক্রপ এবং কাস্টম পিডিএফ সাইজ টুল',
           themePreset: 'blue',
           bgTone: '#f1f5f9',
-          footerText: 'Smart Doc & Photo Studio — 100% Client-Side Utility',
+          footerText: 'Smart Doc & Photo Studio — সম্পূর্ণ ব্রাউজার-ভিত্তিক প্রফেশনাল ইউটিলিটি | GitHub Pages Ready',
           tools: { enhance: true, bgremove: true, idcard: true, pdfsize: true }
         };
       }
+    }
+
+    function renderAdSlot(wrapperId, containerId, rawHtml) {
+      const wrapper = document.getElementById(wrapperId);
+      const container = document.getElementById(containerId);
+      container.innerHTML = '';
+
+      if (!currentSiteConfig.adsEnabled || !rawHtml || !rawHtml.trim()) {
+        wrapper.classList.add('hidden');
+        return;
+      }
+
+      wrapper.classList.remove('hidden');
+      const tempDiv = document.createElement('div');
+      tempDiv.innerHTML = rawHtml;
+
+      Array.from(tempDiv.childNodes).forEach(node => {
+        if (node.tagName === 'SCRIPT') {
+          const s = document.createElement('script');
+          Array.from(node.attributes).forEach(attr => s.setAttribute(attr.name, attr.value));
+          s.text = node.text || node.textContent || '';
+          container.appendChild(s);
+        } else {
+          container.appendChild(node.cloneNode(true));
+        }
+      });
     }
 
     function loadSiteConfig() {
@@ -777,10 +832,13 @@
       }
 
       document.getElementById('site-title-text').textContent = cfg.siteTitle;
-      document.title = `${cfg.siteTitle} | Online Document & Photo Tools`;
+      document.title = `${cfg.siteTitle} | অনলাইন ডকুমেন্ট ও ফটো স্টুডিও`;
       document.getElementById('site-badge-text').textContent = cfg.siteBadge;
       document.getElementById('site-subtitle-text').textContent = cfg.siteSubtitle;
       document.getElementById('site-footer-text').textContent = cfg.footerText;
+
+      renderAdSlot('ad-slot-top-wrapper', 'ad-slot-top-container', cfg.adTopCode);
+      renderAdSlot('ad-slot-bottom-wrapper', 'ad-slot-bottom-container', cfg.adBottomCode);
 
       const header = document.getElementById('main-header');
       const iconBox = document.getElementById('brand-icon-box');
@@ -852,15 +910,19 @@
       if (entered === currentSiteConfig.adminPass) {
         isAdminAuthenticated = true;
         showAdminDashboard();
-        showToast('Admin panel open hoyeche!');
+        showToast('অ্যাডমিন প্যানেলে স্বাগতম।');
       } else {
-        showToast('Vul password!', true);
+        showToast('পাসওয়ার্ড সঠিক নয়।', true);
       }
     }
 
     function showAdminDashboard() {
       document.getElementById('admin-login-view').classList.add('hidden');
       document.getElementById('admin-dashboard-view').classList.remove('hidden');
+
+      document.getElementById('adm-ads-enabled').checked = !!currentSiteConfig.adsEnabled;
+      document.getElementById('adm-ad-top-code').value = currentSiteConfig.adTopCode || '';
+      document.getElementById('adm-ad-bottom-code').value = currentSiteConfig.adBottomCode || '';
 
       document.getElementById('adm-notice-enabled').checked = !!currentSiteConfig.noticeEnabled;
       document.getElementById('adm-notice-text').value = currentSiteConfig.noticeText || '';
@@ -883,11 +945,14 @@
       const newPass = document.getElementById('adm-new-pass').value.trim();
       return {
         adminPass: newPass.length >= 4 ? newPass : currentSiteConfig.adminPass,
+        adsEnabled: document.getElementById('adm-ads-enabled').checked,
+        adTopCode: document.getElementById('adm-ad-top-code').value,
+        adBottomCode: document.getElementById('adm-ad-bottom-code').value,
         noticeEnabled: document.getElementById('adm-notice-enabled').checked,
         noticeText: document.getElementById('adm-notice-text').value.trim(),
         noticeColor: document.getElementById('adm-notice-color').value,
         siteTitle: document.getElementById('adm-site-title').value.trim() || 'Smart Doc & Photo Studio',
-        siteBadge: document.getElementById('adm-site-badge').value.trim() || 'FREE AI TOOLS',
+        siteBadge: document.getElementById('adm-site-badge').value.trim() || 'প্রফেশনাল টুলস',
         siteSubtitle: document.getElementById('adm-site-subtitle').value.trim(),
         themePreset: document.getElementById('adm-theme-preset').value,
         bgTone: document.getElementById('adm-bg-tone').value,
@@ -906,7 +971,7 @@
       currentSiteConfig = updated;
       localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
       applySiteConfigToUI(updated);
-      showToast('Settings save hoyeche ebong live update hoyeche!');
+      showToast('সেটিংস সংরক্ষিত এবং লাইভ আপডেট হয়েছে।');
       if (closeAfter) closeAdminModal();
     }
 
@@ -931,7 +996,7 @@
       a.download = 'index.html';
       a.click();
       URL.revokeObjectURL(url);
-      showToast('Updated index.html download hoyeche! GitHub-e upload korun.');
+      showToast('আপডেটেড index.html ডাউনলোড হয়েছে। GitHub-এ আপলোড করুন।');
     }
 
     window.addEventListener('keydown', (e) => {
@@ -967,15 +1032,14 @@
     }
 
     // =========================================================================
-    // TOOL 1: PHOTO ENHANCER, STRAIGHTEN & CROP (FIXES BANKA PAGE CROP)
+    // TOOL 1: PHOTO ENHANCER, STRAIGHTEN & 4-CORNER PERSPECTIVE TRANSFORM
     // =========================================================================
     let enhImage = null;
     let enhBaseRotation = 0;
     let showingOriginal = false;
-    let enhCropMode = false;
-    let enhCropRect = null;
-    let isEnhCropping = false;
-    let enhCropStart = { x: 0, y: 0 };
+    let enhTransformMode = false;
+    let enhCorners = null;
+    let activeCornerIdx = -1;
 
     const enhUpload = document.getElementById('enh-upload');
     const enhCanvas = document.getElementById('enh-canvas');
@@ -990,14 +1054,15 @@
         img.onload = () => {
           enhImage = img;
           enhBaseRotation = 0;
-          enhCropMode = false;
-          enhCropRect = null;
-          document.getElementById('btn-enh-crop-toggle').classList.remove('ring-2', 'ring-amber-500');
+          enhTransformMode = false;
+          enhCorners = null;
+          activeCornerIdx = -1;
+          document.getElementById('btn-transform-toggle').classList.remove('ring-2', 'ring-amber-600');
           document.getElementById('enh-orig-dim-badge').textContent = `${img.width} × ${img.height} px`;
           applyEnhancePreset('original');
           document.getElementById('enh-placeholder').classList.add('hidden');
           enhCanvas.classList.remove('hidden');
-          showToast(`Chobi load hoyeche (${img.width}×${img.height} px)!`);
+          showToast(`ছবি লোড হয়েছে (${img.width}×${img.height} px)।`);
         };
         img.src = ev.target.result;
       };
@@ -1005,13 +1070,16 @@
     });
 
     ['enh-angle', 'enh-bright', 'enh-contrast', 'enh-sharp', 'enh-sat'].forEach(id => {
-      document.getElementById(id).addEventListener('input', renderEnhancedCanvas);
+      document.getElementById(id).addEventListener('input', () => {
+        enhCorners = null;
+        renderEnhancedCanvas();
+      });
     });
 
     function rotateEnhance90(deg) {
-      if (!enhImage) return showToast('Age ekta chobi upload korun', true);
+      if (!enhImage) return showToast('প্রথমে একটি ছবি নির্বাচন করুন।', true);
       enhBaseRotation = (enhBaseRotation + deg) % 360;
-      enhCropRect = null;
+      enhCorners = null;
       renderEnhancedCanvas();
     }
 
@@ -1024,7 +1092,7 @@
 
       if (type === 'original') {
         angle.value = 0; bright.value = 100; contrast.value = 100; sharp.value = 0; sat.value = 100;
-        enhCropRect = null;
+        enhCorners = null;
       } else if (type === 'doc') {
         bright.value = 118; contrast.value = 165; sharp.value = 55; sat.value = 0;
       } else if (type === 'vivid') {
@@ -1041,46 +1109,197 @@
       renderEnhancedCanvas();
     }
 
-    function toggleEnhCropMode() {
-      if (!enhImage) return showToast('Age ekta chobi upload korun', true);
-      enhCropMode = !enhCropMode;
-      const btn = document.getElementById('btn-enh-crop-toggle');
-      if (enhCropMode) {
-        btn.classList.add('ring-2', 'ring-amber-600', 'bg-amber-200');
-        enhCanvas.classList.add('cursor-crosshair');
-        showToast('Chobir upore box tene crop ongsho select korun');
+    function initDefaultCorners(w, h) {
+      const padX = Math.round(w * 0.12);
+      const padY = Math.round(h * 0.12);
+      return [
+        { x: padX, y: padY },
+        { x: w - padX, y: padY },
+        { x: w - padX, y: h - padY },
+        { x: padX, y: h - padY }
+      ];
+    }
+
+    function resetTransformCorners() {
+      if (!enhImage) return;
+      const buf = buildRotatedEnhancedBuffer();
+      enhCorners = initDefaultCorners(buf.width, buf.height);
+      renderEnhancedCanvas();
+      showToast('চারটি কোণা রিসেট করা হয়েছে।');
+    }
+
+    function toggleTransformMode() {
+      if (!enhImage) return showToast('প্রথমে একটি ছবি নির্বাচন করুন।', true);
+      enhTransformMode = !enhTransformMode;
+      const btn = document.getElementById('btn-transform-toggle');
+      const buf = buildRotatedEnhancedBuffer();
+      if (enhTransformMode) {
+        btn.classList.add('ring-2', 'ring-amber-600');
+        enhCanvas.classList.add('cursor-grab');
+        if (!enhCorners) {
+          enhCorners = initDefaultCorners(buf.width, buf.height);
+        }
+        showToast('চারটি হ্যান্ডেল টেনে ডকুমেন্টের চার কোণায় বসান।');
       } else {
-        btn.classList.remove('ring-2', 'ring-amber-600', 'bg-amber-200');
-        enhCanvas.classList.remove('cursor-crosshair');
-        enhCropRect = null;
+        btn.classList.remove('ring-2', 'ring-amber-600');
+        enhCanvas.classList.remove('cursor-grab');
+        activeCornerIdx = -1;
       }
       renderEnhancedCanvas();
     }
 
     enhCanvas.addEventListener('pointerdown', (e) => {
-      if (!enhImage || !enhCropMode) return;
-      isEnhCropping = true;
-      enhCropStart = getCanvasCoords(enhCanvas, e);
-      enhCropRect = { x: enhCropStart.x, y: enhCropStart.y, w: 0, h: 0 };
+      if (!enhImage || !enhTransformMode || !enhCorners) return;
+      const pos = getCanvasCoords(enhCanvas, e);
+      const scaleRatio = enhCanvas.width / Math.max(1, enhCanvas.getBoundingClientRect().width);
+      const hitRadius = 24 * scaleRatio;
+
+      let closestIdx = -1;
+      let minDist = hitRadius;
+      enhCorners.forEach((pt, idx) => {
+        const d = Math.hypot(pos.x - pt.x, pos.y - pt.y);
+        if (d < minDist) {
+          minDist = d;
+          closestIdx = idx;
+        }
+      });
+
+      if (closestIdx !== -1) {
+        activeCornerIdx = closestIdx;
+        enhCanvas.classList.add('cursor-grabbing');
+      }
     });
 
     enhCanvas.addEventListener('pointermove', (e) => {
-      if (!isEnhCropping || !enhCropMode) return;
-      const curr = getCanvasCoords(enhCanvas, e);
-      const w = curr.x - enhCropStart.x;
-      const h = curr.y - enhCropStart.y;
-      enhCropRect = {
-        x: w >= 0 ? enhCropStart.x : enhCropStart.x + w,
-        y: h >= 0 ? enhCropStart.y : enhCropStart.y + h,
-        w: Math.abs(w),
-        h: Math.abs(h)
+      if (!enhImage || !enhTransformMode || !enhCorners || activeCornerIdx === -1) return;
+      const pos = getCanvasCoords(enhCanvas, e);
+      enhCorners[activeCornerIdx] = {
+        x: Math.max(0, Math.min(enhCanvas.width, pos.x)),
+        y: Math.max(0, Math.min(enhCanvas.height, pos.y))
       };
       renderEnhancedCanvas();
     });
 
     window.addEventListener('pointerup', () => {
-      isEnhCropping = false;
+      activeCornerIdx = -1;
+      enhCanvas.classList.remove('cursor-grabbing');
     });
+
+    function computeHomographyDstToSrc(srcPts, dstW, dstH) {
+      const dstPts = [
+        { x: 0, y: 0 },
+        { x: dstW, y: 0 },
+        { x: dstW, y: dstH },
+        { x: 0, y: dstH }
+      ];
+      const A = [];
+      const b = [];
+      for (let i = 0; i < 4; i++) {
+        const u = dstPts[i].x;
+        const v = dstPts[i].y;
+        const x = srcPts[i].x;
+        const y = srcPts[i].y;
+
+        A.push([u, v, 1, 0, 0, 0, -u * x, -v * x]);
+        b.push(x);
+        A.push([0, 0, 0, u, v, 1, -u * y, -v * y]);
+        b.push(y);
+      }
+
+      const n = 8;
+      for (let col = 0; col < n; col++) {
+        let pivot = col;
+        for (let row = col + 1; row < n; row++) {
+          if (Math.abs(A[row][col]) > Math.abs(A[pivot][col])) pivot = row;
+        }
+        [A[col], A[pivot]] = [A[pivot], A[col]];
+        [b[col], b[pivot]] = [b[pivot], b[col]];
+
+        const div = A[col][col] || 1e-12;
+        for (let j = col; j < n; j++) A[col][j] /= div;
+        b[col] /= div;
+
+        for (let row = 0; row < n; row++) {
+          if (row !== col) {
+            const factor = A[row][col];
+            for (let j = col; j < n; j++) A[row][j] -= factor * A[col][j];
+            b[row] -= factor * b[col];
+          }
+        }
+      }
+      return [...b, 1];
+    }
+
+    function applyPerspectiveTransformCrop() {
+      if (!enhImage) return showToast('প্রথমে একটি ছবি নির্বাচন করুন।', true);
+      const buf = buildRotatedEnhancedBuffer();
+      const quad = enhCorners || initDefaultCorners(buf.width, buf.height);
+
+      const topW = Math.hypot(quad[1].x - quad[0].x, quad[1].y - quad[0].y);
+      const botW = Math.hypot(quad[2].x - quad[3].x, quad[2].y - quad[3].y);
+      const leftH = Math.hypot(quad[3].x - quad[0].x, quad[3].y - quad[0].y);
+      const rightH = Math.hypot(quad[2].x - quad[1].x, quad[2].y - quad[1].y);
+
+      const dstW = Math.max(80, Math.round(Math.max(topW, botW)));
+      const dstH = Math.max(80, Math.round(Math.max(leftH, rightH)));
+
+      const srcCtx = buf.getContext('2d');
+      const srcData = srcCtx.getImageData(0, 0, buf.width, buf.height).data;
+
+      const outCanvas = document.createElement('canvas');
+      outCanvas.width = dstW;
+      outCanvas.height = dstH;
+      const outCtx = outCanvas.getContext('2d');
+      const outImgData = outCtx.createImageData(dstW, dstH);
+      const od = outImgData.data;
+
+      const H = computeHomographyDstToSrc(quad, dstW, dstH);
+      const sw = buf.width;
+      const sh = buf.height;
+
+      for (let v = 0; v < dstH; v++) {
+        for (let u = 0; u < dstW; u++) {
+          const denom = H[6] * u + H[7] * v + H[8];
+          const sx = (H[0] * u + H[1] * v + H[2]) / denom;
+          const sy = (H[3] * u + H[4] * v + H[5]) / denom;
+
+          const ix = Math.round(sx);
+          const iy = Math.round(sy);
+          const dIdx = (v * dstW + u) * 4;
+
+          if (ix >= 0 && ix < sw && iy >= 0 && iy < sh) {
+            const sIdx = (iy * sw + ix) * 4;
+            od[dIdx] = srcData[sIdx];
+            od[dIdx + 1] = srcData[sIdx + 1];
+            od[dIdx + 2] = srcData[sIdx + 2];
+            od[dIdx + 3] = 255;
+          } else {
+            od[dIdx] = 255;
+            od[dIdx + 1] = 255;
+            od[dIdx + 2] = 255;
+            od[dIdx + 3] = 255;
+          }
+        }
+      }
+
+      outCtx.putImageData(outImgData, 0, 0);
+
+      const nextImg = new Image();
+      nextImg.onload = () => {
+        enhImage = nextImg;
+        enhBaseRotation = 0;
+        document.getElementById('enh-angle').value = 0;
+        enhTransformMode = false;
+        enhCorners = null;
+        activeCornerIdx = -1;
+        document.getElementById('btn-transform-toggle').classList.remove('ring-2', 'ring-amber-600');
+        enhCanvas.classList.remove('cursor-grab', 'cursor-grabbing');
+        document.getElementById('enh-orig-dim-badge').textContent = `${dstW} × ${dstH} px`;
+        renderEnhancedCanvas();
+        showToast(`ট্রান্সফর্ম সম্পন্ন হয়েছে (${dstW}×${dstH} px)।`);
+      };
+      nextImg.src = outCanvas.toDataURL('image/png');
+    }
 
     function buildRotatedEnhancedBuffer() {
       const fineAngle = parseFloat(document.getElementById('enh-angle').value);
@@ -1122,41 +1341,6 @@
       return buf;
     }
 
-    function applyEnhCrop() {
-      if (!enhImage) return showToast('Age ekta chobi upload korun', true);
-      if (!enhCropRect || enhCropRect.w < 12 || enhCropRect.h < 12) {
-        return showToast('Age "Crop Box On/Off" diye chobir upore box tanun', true);
-      }
-
-      const rotatedBuf = buildRotatedEnhancedBuffer();
-      const sx = Math.max(0, Math.round(enhCropRect.x));
-      const sy = Math.max(0, Math.round(enhCropRect.y));
-      const sw = Math.min(rotatedBuf.width - sx, Math.round(enhCropRect.w));
-      const sh = Math.min(rotatedBuf.height - sy, Math.round(enhCropRect.h));
-
-      if (sw < 10 || sh < 10) return showToast('Crop area thikmoto select korun', true);
-
-      const croppedCanvas = document.createElement('canvas');
-      croppedCanvas.width = sw;
-      croppedCanvas.height = sh;
-      croppedCanvas.getContext('2d').drawImage(rotatedBuf, sx, sy, sw, sh, 0, 0, sw, sh);
-
-      const nextImg = new Image();
-      nextImg.onload = () => {
-        enhImage = nextImg;
-        enhBaseRotation = 0;
-        document.getElementById('enh-angle').value = 0;
-        enhCropMode = false;
-        enhCropRect = null;
-        document.getElementById('btn-enh-crop-toggle').classList.remove('ring-2', 'ring-amber-600', 'bg-amber-200');
-        enhCanvas.classList.remove('cursor-crosshair');
-        document.getElementById('enh-orig-dim-badge').textContent = `${sw} × ${sh} px`;
-        renderEnhancedCanvas();
-        showToast(`Chobi soja hoye crop hoyeche (${sw}×${sh} px)!`);
-      };
-      nextImg.src = croppedCanvas.toDataURL('image/png');
-    }
-
     function renderEnhancedCanvas() {
       if (!enhImage) return;
 
@@ -1178,18 +1362,44 @@
       enhCtx.clearRect(0, 0, enhCanvas.width, enhCanvas.height);
       enhCtx.drawImage(buf, 0, 0);
 
-      // Draw crop selection overlay if active
-      if (enhCropMode && enhCropRect && enhCropRect.w > 8 && enhCropRect.h > 8) {
-        enhCtx.fillStyle = 'rgba(15, 23, 42, 0.45)';
-        enhCtx.fillRect(0, 0, enhCanvas.width, enhCanvas.height);
-        enhCtx.drawImage(
-          buf,
-          enhCropRect.x, enhCropRect.y, enhCropRect.w, enhCropRect.h,
-          enhCropRect.x, enhCropRect.y, enhCropRect.w, enhCropRect.h
-        );
+      if (enhTransformMode) {
+        if (!enhCorners) enhCorners = initDefaultCorners(buf.width, buf.height);
+
+        enhCtx.save();
+        enhCtx.fillStyle = 'rgba(15, 23, 42, 0.42)';
+        enhCtx.beginPath();
+        enhCtx.rect(0, 0, enhCanvas.width, enhCanvas.height);
+        enhCtx.moveTo(enhCorners[0].x, enhCorners[0].y);
+        for (let i = 1; i < 4; i++) enhCtx.lineTo(enhCorners[i].x, enhCorners[i].y);
+        enhCtx.closePath();
+        enhCtx.fill('evenodd');
+        enhCtx.restore();
+
         enhCtx.strokeStyle = '#f59e0b';
-        enhCtx.lineWidth = Math.max(3, enhCanvas.width / 300);
-        enhCtx.strokeRect(enhCropRect.x, enhCropRect.y, enhCropRect.w, enhCropRect.h);
+        enhCtx.lineWidth = Math.max(3, enhCanvas.width / 260);
+        enhCtx.beginPath();
+        enhCtx.moveTo(enhCorners[0].x, enhCorners[0].y);
+        for (let i = 1; i < 4; i++) enhCtx.lineTo(enhCorners[i].x, enhCorners[i].y);
+        enhCtx.closePath();
+        enhCtx.stroke();
+
+        const r = Math.max(10, enhCanvas.width / 85);
+        const labels = ['TL', 'TR', 'BR', 'BL'];
+        enhCorners.forEach((pt, idx) => {
+          enhCtx.beginPath();
+          enhCtx.arc(pt.x, pt.y, r, 0, Math.PI * 2);
+          enhCtx.fillStyle = idx === activeCornerIdx ? '#10b981' : '#2563eb';
+          enhCtx.fill();
+          enhCtx.lineWidth = Math.max(2, r / 4);
+          enhCtx.strokeStyle = '#ffffff';
+          enhCtx.stroke();
+
+          enhCtx.fillStyle = '#ffffff';
+          enhCtx.font = `bold ${Math.max(10, Math.round(r * 0.85))}px sans-serif`;
+          enhCtx.textAlign = 'center';
+          enhCtx.textBaseline = 'middle';
+          enhCtx.fillText(labels[idx], pt.x, pt.y);
+        });
       }
     }
 
@@ -1217,7 +1427,7 @@
     }
 
     function downloadEnhanced(format) {
-      if (!enhImage) return showToast('Age ekta chobi upload korun', true);
+      if (!enhImage) return showToast('প্রথমে একটি ছবি নির্বাচন করুন।', true);
       const cleanBuf = buildRotatedEnhancedBuffer();
       const link = document.createElement('a');
       const w = cleanBuf.width;
@@ -1225,13 +1435,15 @@
       link.download = `enhanced_${w}x${h}_${Date.now()}.${format}`;
       link.href = cleanBuf.toDataURL(format === 'png' ? 'image/png' : 'image/jpeg', 0.96);
       link.click();
-      showToast(`Asol mapey (${w}×${h} px) download hoyeche!`);
+      showToast(`আসল মাপে (${w}×${h} px) ডাউনলোড হয়েছে।`);
     }
 
     // =========================================================================
-    // TOOL 2: BACKGROUND REMOVER & COLOR CHANGER (FIXED PROPER REMOVAL)
+    // TOOL 2: SUBJECT-AWARE BACKGROUND REMOVER & COLOR CHANGER
     // =========================================================================
     let bgOrigImage = null;
+    let bgRawProbCanvas = document.createElement('canvas');
+    let bgRawProbCtx = bgRawProbCanvas.getContext('2d');
     let bgMaskCanvas = document.createElement('canvas');
     let bgMaskCtx = bgMaskCanvas.getContext('2d');
     let bgSelectedColor = 'transparent';
@@ -1258,6 +1470,8 @@
           const h = img.height;
           bgCanvas.width = w;
           bgCanvas.height = h;
+          bgRawProbCanvas.width = w;
+          bgRawProbCanvas.height = h;
           bgMaskCanvas.width = w;
           bgMaskCanvas.height = h;
 
@@ -1265,7 +1479,7 @@
           resetBgMask();
           document.getElementById('bg-placeholder').classList.add('hidden');
           bgCanvas.classList.remove('hidden');
-          showToast(`Chobi load hoyeche (${w}×${h} px)!`);
+          showToast(`ছবি লোড হয়েছে (${w}×${h} px)।`);
         };
         img.src = ev.target.result;
       };
@@ -1274,6 +1488,8 @@
 
     function resetBgMask() {
       if (!bgOrigImage) return;
+      bgRawProbCtx.fillStyle = '#ffffff';
+      bgRawProbCtx.fillRect(0, 0, bgRawProbCanvas.width, bgRawProbCanvas.height);
       bgMaskCtx.fillStyle = '#ffffff';
       bgMaskCtx.fillRect(0, 0, bgMaskCanvas.width, bgMaskCanvas.height);
       renderBgComposite();
@@ -1313,45 +1529,57 @@
       const pos = getCanvasCoords(bgCanvas, e);
       const scaleRatio = bgCanvas.width / Math.max(1, bgCanvas.getBoundingClientRect().width);
       const size = parseInt(document.getElementById('bg-brush-size').value, 10) * scaleRatio;
+
+      const fillCol = bgBrushMode === 'erase' ? '#000000' : '#ffffff';
+      bgRawProbCtx.beginPath();
+      bgRawProbCtx.arc(pos.x, pos.y, size / 2, 0, Math.PI * 2);
+      bgRawProbCtx.fillStyle = fillCol;
+      bgRawProbCtx.fill();
+
       bgMaskCtx.beginPath();
       bgMaskCtx.arc(pos.x, pos.y, size / 2, 0, Math.PI * 2);
-      bgMaskCtx.fillStyle = bgBrushMode === 'erase' ? '#000000' : '#ffffff';
+      bgMaskCtx.fillStyle = fillCol;
       bgMaskCtx.fill();
+
       renderBgComposite();
     }
 
-    function refineMaskEdges(w, h) {
-      // Smooth slight jagged edges on mask for cleaner cutout
-      const src = bgMaskCtx.getImageData(0, 0, w, h);
-      const d = src.data;
-      const out = new Uint8ClampedArray(d);
+    function applyMaskThresholdAndRender() {
+      if (!bgOrigImage) return;
+      const w = bgCanvas.width;
+      const h = bgCanvas.height;
+      const sens = parseInt(document.getElementById('bg-smoothness').value, 10);
+      const threshold = Math.round(220 - sens * 1.4);
 
-      for (let y = 1; y < h - 1; y++) {
-        for (let x = 1; x < w - 1; x++) {
-          const idx = (y * w + x) * 4;
-          let sum = 0;
-          for (let dy = -1; dy <= 1; dy++) {
-            for (let dx = -1; dx <= 1; dx++) {
-              sum += d[((y + dy) * w + (x + dx)) * 4];
-            }
-          }
-          const avg = sum / 9;
-          const val = avg >= 120 ? 255 : 0;
-          out[idx] = val;
-          out[idx + 1] = val;
-          out[idx + 2] = val;
-          out[idx + 3] = 255;
+      const raw = bgRawProbCtx.getImageData(0, 0, w, h).data;
+      const out = bgMaskCtx.createImageData(w, h);
+      const od = out.data;
+
+      for (let i = 0; i < raw.length; i += 4) {
+        const p = raw[i];
+        let alpha = 0;
+        if (p >= threshold + 18) {
+          alpha = 255;
+        } else if (p <= threshold - 18) {
+          alpha = 0;
+        } else {
+          alpha = Math.round(((p - (threshold - 18)) / 36) * 255);
         }
+        od[i] = alpha;
+        od[i + 1] = alpha;
+        od[i + 2] = alpha;
+        od[i + 3] = 255;
       }
-      bgMaskCtx.putImageData(new ImageData(out, w, h), 0, 0);
+      bgMaskCtx.putImageData(out, 0, 0);
+      renderBgComposite();
     }
 
     async function runAutoBackgroundRemove() {
-      if (!bgOrigImage) return showToast('Age ekta chobi upload korun', true);
+      if (!bgOrigImage) return showToast('প্রথমে একটি ছবি নির্বাচন করুন।', true);
       const btn = document.getElementById('btn-ai-bg');
       const status = document.getElementById('ai-bg-status');
       btn.disabled = true;
-      status.textContent = '⏳ Background remove hocche...';
+      status.textContent = '⏳ সাবজেক্ট শনাক্ত করে ব্যাকগ্রাউন্ড সরানো হচ্ছে...';
 
       const w = bgCanvas.width;
       const h = bgCanvas.height;
@@ -1367,42 +1595,30 @@
             const timeout = setTimeout(() => reject(new Error('Timeout')), 12000);
             selfieSegmentation.onResults((results) => {
               clearTimeout(timeout);
-              bgMaskCtx.clearRect(0, 0, w, h);
-              bgMaskCtx.drawImage(results.segmentationMask, 0, 0, w, h);
-
-              const mData = bgMaskCtx.getImageData(0, 0, w, h);
-              const d = mData.data;
-              for (let i = 0; i < d.length; i += 4) {
-                const clean = d[i] > 140 ? 255 : 0;
-                d[i] = clean;
-                d[i + 1] = clean;
-                d[i + 2] = clean;
-                d[i + 3] = 255;
-              }
-              bgMaskCtx.putImageData(mData, 0, 0);
-              refineMaskEdges(w, h);
+              bgRawProbCtx.clearRect(0, 0, w, h);
+              bgRawProbCtx.drawImage(results.segmentationMask, 0, 0, w, h);
               resolve();
             });
             selfieSegmentation.send({ image: bgOrigImage }).catch(reject);
           });
 
-          status.textContent = '✅ Background remove hoyeche! Brush diye edge fix korte paren.';
-          showToast('AI background remove sompurno!');
+          applyMaskThresholdAndRender();
+          status.textContent = '✅ ব্যাকগ্রাউন্ড রিমুভ সম্পন্ন হয়েছে।';
+          showToast('ব্যাকগ্রাউন্ড রিমুভ সম্পন্ন হয়েছে।');
         } else {
           throw new Error('Fallback');
         }
       } catch (err) {
-        smartBorderFloodFillRemove(w, h);
-        status.textContent = '✅ Smart background remove hoyeche! Brush diye nikhut korun.';
-        showToast('Background remove sompurno!');
+        smartSubjectDetectFallback(w, h);
+        applyMaskThresholdAndRender();
+        status.textContent = '✅ সাবজেক্ট শনাক্ত করে ব্যাকগ্রাউন্ড সরানো হয়েছে।';
+        showToast('ব্যাকগ্রাউন্ড রিমুভ সম্পন্ন হয়েছে।');
       } finally {
-        renderBgComposite();
         btn.disabled = false;
       }
     }
 
-    // Flood-fill from image border so interior bright colors (like white shirt) are NOT erased
-    function smartBorderFloodFillRemove(w, h) {
+    function smartSubjectDetectFallback(w, h) {
       const tmp = document.createElement('canvas');
       tmp.width = w;
       tmp.height = h;
@@ -1410,86 +1626,49 @@
       tCtx.drawImage(bgOrigImage, 0, 0, w, h);
       const imgData = tCtx.getImageData(0, 0, w, h).data;
 
-      // Sample border pixels for dominant background color
-      const borderSamples = [];
-      for (let x = 0; x < w; x += Math.max(1, Math.floor(w / 40))) {
-        borderSamples.push([x, 0], [x, h - 1]);
+      const samples = [];
+      const stepX = Math.max(1, Math.floor(w / 50));
+      const stepY = Math.max(1, Math.floor(h / 50));
+      for (let x = 0; x < w; x += stepX) {
+        samples.push([x, 0], [x, h - 1]);
       }
-      for (let y = 0; y < h; y += Math.max(1, Math.floor(h / 40))) {
-        borderSamples.push([0, y], [w - 1, y]);
+      for (let y = 0; y < h; y += stepY) {
+        samples.push([0, y], [w - 1, y]);
       }
 
-      let rSum = 0, gSum = 0, bSum = 0;
-      borderSamples.forEach(([sx, sy]) => {
+      const bgColors = samples.map(([sx, sy]) => {
         const idx = (sy * w + sx) * 4;
-        rSum += imgData[idx];
-        gSum += imgData[idx + 1];
-        bSum += imgData[idx + 2];
+        return [imgData[idx], imgData[idx + 1], imgData[idx + 2]];
       });
-      const bgR = rSum / borderSamples.length;
-      const bgG = gSum / borderSamples.length;
-      const bgB = bSum / borderSamples.length;
 
-      const visited = new Uint8Array(w * h);
-      const isBgPixel = new Uint8Array(w * h);
-      const tol = 52;
-      const queue = [];
+      const probData = bgRawProbCtx.createImageData(w, h);
+      const pd = probData.data;
 
-      for (let i = 0; i < borderSamples.length; i++) {
-        const [bx, by] = borderSamples[i];
-        const pIdx = by * w + bx;
-        if (!visited[pIdx]) {
-          visited[pIdx] = 1;
-          const dIdx = pIdx * 4;
-          const dist = Math.hypot(imgData[dIdx] - bgR, imgData[dIdx + 1] - bgG, imgData[dIdx + 2] - bgB);
-          if (dist < tol) {
-            isBgPixel[pIdx] = 1;
-            queue.push(pIdx);
+      for (let y = 0; y < h; y++) {
+        for (let x = 0; x < w; x++) {
+          const idx = (y * w + x) * 4;
+          const r = imgData[idx], g = imgData[idx + 1], b = imgData[idx + 2];
+
+          let minDist = Infinity;
+          for (let s = 0; s < bgColors.length; s += 3) {
+            const c = bgColors[s];
+            const dist = Math.hypot(r - c[0], g - c[1], b - c[2]);
+            if (dist < minDist) minDist = dist;
           }
+
+          const nx = (x - w / 2) / (w / 2);
+          const ny = (y - h / 2) / (h / 2);
+          const centerDist = Math.hypot(nx, ny);
+          const centerBonus = centerDist < 0.55 ? 45 : 0;
+
+          const score = Math.min(255, Math.max(0, minDist * 3.2 + centerBonus));
+          pd[idx] = score;
+          pd[idx + 1] = score;
+          pd[idx + 2] = score;
+          pd[idx + 3] = 255;
         }
       }
-
-      let head = 0;
-      while (head < queue.length) {
-        const curr = queue[head++];
-        const cx = curr % w;
-        const cy = (curr - cx) / w;
-
-        const neighbors = [
-          [cx + 1, cy],
-          [cx - 1, cy],
-          [cx, cy + 1],
-          [cx, cy - 1]
-        ];
-        for (let n = 0; n < 4; n++) {
-          const nx = neighbors[n][0];
-          const ny = neighbors[n][1];
-          if (nx < 0 || ny < 0 || nx >= w || ny >= h) continue;
-          const nIdx = ny * w + nx;
-          if (visited[nIdx]) continue;
-          visited[nIdx] = 1;
-
-          const dIdx = nIdx * 4;
-          const dist = Math.hypot(imgData[dIdx] - bgR, imgData[dIdx + 1] - bgG, imgData[dIdx + 2] - bgB);
-          if (dist < tol) {
-            isBgPixel[nIdx] = 1;
-            queue.push(nIdx);
-          }
-        }
-      }
-
-      const maskData = bgMaskCtx.createImageData(w, h);
-      const md = maskData.data;
-      for (let p = 0; p < w * h; p++) {
-        const val = isBgPixel[p] ? 0 : 255;
-        const mIdx = p * 4;
-        md[mIdx] = val;
-        md[mIdx + 1] = val;
-        md[mIdx + 2] = val;
-        md[mIdx + 3] = 255;
-      }
-      bgMaskCtx.putImageData(maskData, 0, 0);
-      refineMaskEdges(w, h);
+      bgRawProbCtx.putImageData(probData, 0, 0);
     }
 
     function renderBgComposite() {
@@ -1519,7 +1698,7 @@
     }
 
     function downloadBgImage(format) {
-      if (!bgOrigImage) return showToast('Age ekta chobi upload korun', true);
+      if (!bgOrigImage) return showToast('প্রথমে একটি ছবি নির্বাচন করুন।', true);
       const link = document.createElement('a');
       const w = bgCanvas.width;
       const h = bgCanvas.height;
@@ -1540,21 +1719,23 @@
         link.href = bgCanvas.toDataURL('image/png');
       }
       link.click();
-      showToast(`Asol mapey (${w}×${h} px) download hoyeche!`);
+      showToast(`আসল মাপে (${w}×${h} px) ডাউনলোড হয়েছে।`);
     }
 
     // =========================================================================
-    // TOOL 3: AADHAR / ID CARD ZOOM & CROP
+    // TOOL 3: AADHAR / ID MAKER ZOOM AT POINTER / CROP TARGET
     // =========================================================================
     let idSourceImg = null;
     let idBaseWidth = 0;
     let idBaseHeight = 0;
     let idZoomScale = 1.0;
+    let idFitScale = 1.0;
     let idPdfDoc = null;
     let idPdfBuffer = null;
-    let cropRect = null; // stored in base image coordinates
+    let cropRect = null;
     let isCropping = false;
     let cropStart = { x: 0, y: 0 };
+    let lastPointerClientPos = null;
 
     const idUpload = document.getElementById('id-upload');
     const idSourceCanvas = document.getElementById('id-source-canvas');
@@ -1581,7 +1762,7 @@
             c.height = img.height;
             c.getContext('2d').drawImage(img, 0, 0);
             setIdSourceCanvas(c);
-            showToast('Card-er chobi load hoyeche! Zoom kore crop korun.');
+            showToast('কার্ডের ছবি লোড হয়েছে। প্রয়োজনীয় স্থানে জুম করে ক্রপ করুন।');
           };
           img.src = ev.target.result;
         };
@@ -1605,20 +1786,20 @@
         for (let i = 1; i <= idPdfDoc.numPages; i++) {
           const opt = document.createElement('option');
           opt.value = i;
-          opt.textContent = `Page ${i}`;
+          opt.textContent = `পৃষ্ঠা ${i}`;
           pageSel.appendChild(opt);
         }
         if (idPdfDoc.numPages > 1) {
           document.getElementById('id-pdf-pages').classList.remove('hidden');
         }
         await renderSelectedIdPdfPage();
-        showToast('PDF load hoyeche! Zoom kore card select korun.');
+        showToast('পিডিএফ লোড হয়েছে। প্রয়োজনীয় স্থানে জুম করে ক্রপ করুন।');
       } catch (err) {
         if (err.name === 'PasswordException') {
           document.getElementById('pdf-pass-box').classList.remove('hidden');
-          showToast('Ei PDF khulte password din', true);
+          showToast('এই পিডিএফ খুলতে পাসওয়ার্ড দিন।', true);
         } else {
-          showToast('PDF porte somoshya hoyeche.', true);
+          showToast('পিডিএফ ফাইলটি পড়া যাচ্ছে না।', true);
         }
       }
     }
@@ -1640,35 +1821,81 @@
       idBaseWidth = canvasEl.width;
       idBaseHeight = canvasEl.height;
 
-      // Fit nicely inside scroll container initially
-      const maxFitW = Math.max(300, idScrollContainer.clientWidth - 36);
-      const fitScale = Math.min(1, maxFitW / idBaseWidth);
-      idZoomScale = Number(fitScale.toFixed(2)) || 1;
+      const maxFitW = Math.max(300, idScrollContainer.clientWidth - 32);
+      idFitScale = Number(Math.min(1, maxFitW / idBaseWidth).toFixed(2)) || 1;
+      idZoomScale = idFitScale;
       cropRect = null;
 
       applyIdZoomAndRedraw();
       document.getElementById('id-placeholder').classList.add('hidden');
       idSourceCanvas.classList.remove('hidden');
+      idScrollContainer.scrollLeft = 0;
+      idScrollContainer.scrollTop = 0;
     }
 
-    function adjustIdZoom(delta) {
-      if (!idSourceImg) return showToast('Age PDF ba chobi upload korun', true);
-      idZoomScale = Math.min(3.5, Math.max(0.35, Number((idZoomScale + delta).toFixed(2))));
+    function zoomIdAtPoint(delta, anchorClientX = null, anchorClientY = null) {
+      if (!idSourceImg) return showToast('প্রথমে পিডিএফ বা ছবি নির্বাচন করুন।', true);
+      const prevScale = idZoomScale;
+      const nextScale = Math.min(4.0, Math.max(0.25, Number((prevScale + delta).toFixed(2))));
+      if (nextScale === prevScale) return;
+
+      const containerRect = idScrollContainer.getBoundingClientRect();
+      const canvasRect = idSourceCanvas.getBoundingClientRect();
+
+      let focusXInCanvas;
+      let focusYInCanvas;
+      let focusXInViewport;
+      let focusYInViewport;
+
+      if (anchorClientX !== null && anchorClientY !== null) {
+        focusXInViewport = anchorClientX - containerRect.left;
+        focusYInViewport = anchorClientY - containerRect.top;
+        focusXInCanvas = anchorClientX - canvasRect.left;
+        focusYInCanvas = anchorClientY - canvasRect.top;
+      } else if (cropRect && cropRect.w > 5 && cropRect.h > 5) {
+        const cx = (cropRect.x + cropRect.w / 2) * prevScale;
+        const cy = (cropRect.y + cropRect.h / 2) * prevScale;
+        focusXInCanvas = cx;
+        focusYInCanvas = cy;
+        focusXInViewport = Math.min(containerRect.width * 0.7, Math.max(containerRect.width * 0.3, cx - idScrollContainer.scrollLeft));
+        focusYInViewport = Math.min(containerRect.height * 0.7, Math.max(containerRect.height * 0.3, cy - idScrollContainer.scrollTop));
+      } else {
+        focusXInViewport = containerRect.width / 2;
+        focusYInViewport = containerRect.height / 2;
+        focusXInCanvas = idScrollContainer.scrollLeft + focusXInViewport - idSourceCanvas.offsetLeft;
+        focusYInCanvas = idScrollContainer.scrollTop + focusYInViewport - idSourceCanvas.offsetTop;
+      }
+
+      const ratio = nextScale / prevScale;
+      idZoomScale = nextScale;
       applyIdZoomAndRedraw();
+
+      const newFocusXInCanvas = focusXInCanvas * ratio;
+      const newFocusYInCanvas = focusYInCanvas * ratio;
+
+      idScrollContainer.scrollLeft = Math.max(0, idSourceCanvas.offsetLeft + newFocusXInCanvas - focusXInViewport);
+      idScrollContainer.scrollTop = Math.max(0, idSourceCanvas.offsetTop + newFocusYInCanvas - focusYInViewport);
     }
 
     function resetIdZoom() {
       if (!idSourceImg) return;
-      idZoomScale = 1.0;
+      idZoomScale = idFitScale;
       applyIdZoomAndRedraw();
+      idScrollContainer.scrollLeft = 0;
+      idScrollContainer.scrollTop = 0;
     }
+
+    idScrollContainer.addEventListener('pointermove', (e) => {
+      lastPointerClientPos = { x: e.clientX, y: e.clientY };
+    });
 
     idScrollContainer.addEventListener('wheel', (e) => {
       if (!idSourceImg) return;
-      if (e.ctrlKey || Math.abs(e.deltaY) > 0) {
-        e.preventDefault();
-        adjustIdZoom(e.deltaY < 0 ? 0.15 : -0.15);
-      }
+      e.preventDefault();
+      const step = e.deltaY < 0 ? 0.2 : -0.2;
+      const ax = e.clientX || (lastPointerClientPos ? lastPointerClientPos.x : null);
+      const ay = e.clientY || (lastPointerClientPos ? lastPointerClientPos.y : null);
+      zoomIdAtPoint(step, ax, ay);
     }, { passive: false });
 
     function applyIdZoomAndRedraw() {
@@ -1723,7 +1950,7 @@
       idSourceCtx.clearRect(0, 0, w, h);
       idSourceCtx.drawImage(idSourceImg, 0, 0, w, h);
 
-      if (cropRect && cropRect.w > 8 && cropRect.h > 8) {
+      if (cropRect && cropRect.w > 6 && cropRect.h > 6) {
         const dx = cropRect.x * idZoomScale;
         const dy = cropRect.y * idZoomScale;
         const dw = cropRect.w * idZoomScale;
@@ -1745,8 +1972,8 @@
     }
 
     function captureIdCrop(side) {
-      if (!idSourceImg || !cropRect || cropRect.w < 10) {
-        return showToast('Age chobir upore box tene card select korun', true);
+      if (!idSourceImg || !cropRect || cropRect.w < 8) {
+        return showToast('প্রথমে ছবির ওপর বক্স টেনে অংশ নির্বাচন করুন।', true);
       }
       const thumb = document.getElementById(side === 'front' ? 'id-front-thumb' : 'id-back-thumb');
       thumb.width = 1011;
@@ -1759,14 +1986,14 @@
         cropRect.x, cropRect.y, cropRect.w, cropRect.h,
         0, 0, thumb.width, thumb.height
       );
-      showToast(side === 'front' ? 'Front ongsho save hoyeche!' : 'Back ongsho save hoyeche!');
+      showToast(side === 'front' ? 'সামনের অংশ সংরক্ষিত হয়েছে।' : 'পেছনের অংশ সংরক্ষিত হয়েছে।');
     }
 
     function exportIdA4(format) {
       const frontCanvas = document.getElementById('id-front-thumb');
       const backCanvas = document.getElementById('id-back-thumb');
       if (frontCanvas.width !== 1011 && backCanvas.width !== 1011) {
-        return showToast('Ontoto Front ba Back crop kore save korun', true);
+        return showToast('অন্তত সামনের বা পেছনের অংশ ক্রপ করে সেভ করুন।', true);
       }
 
       const a4 = document.createElement('canvas');
@@ -1803,13 +2030,13 @@
         link.download = `ID_Card_A4_Print_${Date.now()}.jpg`;
         link.href = dataUrl;
         link.click();
-        showToast('A4 ID card image download hoyeche!');
+        showToast('এ-ফোর কার্ড ইমেজ ডাউনলোড হয়েছে।');
       } else {
         const { jsPDF } = window.jspdf;
         const pdf = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
         pdf.addImage(dataUrl, 'JPEG', 0, 0, 210, 297);
         pdf.save(`ID_Card_A4_Print_${Date.now()}.pdf`);
-        showToast('A4 ID card PDF download hoyeche!');
+        showToast('এ-ফোর কার্ড পিডিএফ ডাউনলোড হয়েছে।');
       }
     }
 
@@ -1830,9 +2057,9 @@
       compressPdfBytes = await file.arrayBuffer();
       const doc = await pdfjsLib.getDocument({ data: compressPdfBytes.slice(0) }).promise;
       compressPdfPageCount = doc.numPages;
-      document.getElementById('pdf-page-count').textContent = compressPdfPageCount + ' ti';
+      document.getElementById('pdf-page-count').textContent = compressPdfPageCount + ' টি';
       document.getElementById('pdf-info-card').classList.remove('hidden');
-      showToast('PDF load hoyeche! Target KB likhe Convert korun.');
+      showToast('পিডিএফ লোড হয়েছে। কাঙ্ক্ষিত KB লিখে কনভার্ট করুন।');
     });
 
     function setTargetKb(kb) {
@@ -1841,9 +2068,9 @@
     }
 
     async function compressPdfToTargetSize() {
-      if (!compressPdfBytes) return showToast('Age ekta PDF file upload korun', true);
+      if (!compressPdfBytes) return showToast('প্রথমে একটি পিডিএফ ফাইল নির্বাচন করুন।', true);
       const targetKb = parseFloat(document.getElementById('pdf-target-kb').value);
-      if (!targetKb || targetKb < 10) return showToast('Thik KB size likhun (ontoto 15 KB)', true);
+      if (!targetKb || targetKb < 10) return showToast('সঠিক KB সাইজ লিখুন (অন্তত ১৫ KB)।', true);
 
       const targetBytes = targetKb * 1024;
       const btn = document.getElementById('btn-compress-pdf');
@@ -1861,7 +2088,7 @@
 
         const baseCanvases = [];
         for (let i = 1; i <= pdfDoc.numPages; i++) {
-          progText.textContent = `Page ${i}/${pdfDoc.numPages} process hocche...`;
+          progText.textContent = `পৃষ্ঠা ${i}/${pdfDoc.numPages} প্রসেস হচ্ছে...`;
           progBar.style.width = `${Math.round((i / pdfDoc.numPages) * 45)}%`;
           const page = await pdfDoc.getPage(i);
           const vp = page.getViewport({ scale: 1.6 });
@@ -1904,7 +2131,7 @@
 
         for (let sIdx = 0; sIdx < scales.length; sIdx++) {
           const sc = scales[sIdx];
-          progText.textContent = `Size optimize hocche (${sIdx + 1}/${scales.length})...`;
+          progText.textContent = `সাইজ অপ্টিমাইজ করা হচ্ছে (${sIdx + 1}/${scales.length})...`;
           progBar.style.width = `${50 + sIdx * 10}%`;
 
           let low = 0.12;
@@ -1936,11 +2163,11 @@
 
         progBox.classList.add('hidden');
         document.getElementById('pdf-result-box').classList.remove('hidden');
-        showToast(`Sofol! PDF ekhon ${finalKb} KB size-e toiri.`);
+        showToast(`সফলভাবে তৈরি হয়েছে (${finalKb} KB)।`);
       } catch (err) {
         console.error(err);
         progBox.classList.add('hidden');
-        showToast('PDF convert korte somoshya hoyeche.', true);
+        showToast('পিডিএফ কনভার্ট করতে সমস্যা হয়েছে।', true);
       } finally {
         btn.disabled = false;
       }
